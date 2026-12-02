@@ -1,0 +1,127 @@
+{
+  "casino": "Bets.io",
+  "category": "bets.io",
+  "capturedAt": "2026-12-02T05:31:06.833Z",
+  "games": [
+    {
+      "name": "Wheel of Gods",
+      "url": "https://www.bets.io/casino/games/wheel-of-gods",
+      "id": "wheel-of-gods",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sugar Megarush",
+      "url": "https://www.bets.io/casino/games/sugar-megarush",
+      "id": "sugar-megarush",
+      "category": "new-releases"
+    },
+    {
+      "name": "40 Xmas Gifts Hotfire",
+      "url": "https://www.bets.io/casino/games/40-xmas-gifts-hotfire",
+      "id": "40-xmas-gifts-hotfire",
+      "category": "new-releases"
+    },
+    {
+      "name": "Burning Fleet Treasures: Hold & Win",
+      "url": "https://www.bets.io/casino/games/burning-fleet-treasures-hold-win",
+      "id": "burning-fleet-treasures-hold-win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Starlight Princess Pop",
+      "url": "https://www.bets.io/casino/games/starlight-princess-pop",
+      "id": "starlight-princess-pop",
+      "category": "new-releases"
+    },
+    {
+      "name": "Skybound Bail2Win",
+      "url": "https://www.bets.io/casino/games/skybound-bail2win",
+      "id": "skybound-bail2win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Xmas Guardians Megaways",
+      "url": "https://www.bets.io/casino/games/xmas-guardians-megaways",
+      "id": "xmas-guardians-megaways",
+      "category": "new-releases"
+    },
+    {
+      "name": "The Shopaholic",
+      "url": "https://www.bets.io/casino/games/the-shopaholic",
+      "id": "the-shopaholic",
+      "category": "new-releases"
+    },
+    {
+      "name": "Le Gift Grabber",
+      "url": "https://www.bets.io/casino/games/le-gift-grabber",
+      "id": "le-gift-grabber",
+      "category": "new-releases"
+    },
+    {
+      "name": "Gonzo Goes Mental",
+      "url": "https://www.bets.io/casino/games/gonzo-goes-mental",
+      "id": "gonzo-goes-mental",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Royal Bags. Christmas edition",
+      "url": "https://www.bets.io/casino/games/3-royal-bags-christmas-edition",
+      "id": "3-royal-bags-christmas-edition",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Dragon's Secrets",
+      "url": "https://www.bets.io/casino/games/3-dragons-secrets",
+      "id": "3-dragons-secrets",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Bass Christmas Blast 1000",
+      "url": "https://www.bets.io/casino/games/big-bass-christmas-blast-1000",
+      "id": "big-bass-christmas-blast-1000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wild in the Box",
+      "url": "https://www.bets.io/casino/games/wild-in-the-box",
+      "id": "wild-in-the-box",
+      "category": "new-releases"
+    },
+    {
+      "name": "Flip the Bird: Max Chaos",
+      "url": "https://www.bets.io/casino/games/flip-the-bird-max-chaos",
+      "id": "flip-the-bird-max-chaos",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel Of Power",
+      "url": "https://www.bets.io/casino/games/wheel-of-power",
+      "id": "wheel-of-power",
+      "category": "new-releases"
+    },
+    {
+      "name": "Croco Clover",
+      "url": "https://www.bets.io/casino/games/croco-clover",
+      "id": "croco-clover",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bonanza More Gold",
+      "url": "https://www.bets.io/casino/games/bonanza-more-gold",
+      "id": "bonanza-more-gold",
+      "category": "new-releases"
+    },
+    {
+      "name": "El Frog X-mas Cruise",
+      "url": "https://www.bets.io/casino/games/el-frog-x-mas-cruise",
+      "id": "el-frog-x-mas-cruise",
+      "category": "new-releases"
+    },
+    {
+      "name": "Arcade Raider",
+      "url": "https://www.bets.io/casino/games/arcade-raider",
+      "id": "arcade-raider",
+      "category": "new-releases"
+    }
+  ]
+}

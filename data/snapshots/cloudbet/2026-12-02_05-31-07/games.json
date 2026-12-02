@@ -1,0 +1,469 @@
+{
+  "casino": "Cloudbet",
+  "category": "cloudbet",
+  "capturedAt": "2026-12-02T05:31:07.271Z",
+  "games": [
+    {
+      "name": "Le Gift Grabber",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/legiftgrabber_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/0898a997-b000-4d5a-bb3a-708764c2e41a.png",
+      "id": "legiftgrabber_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Unboxing Oblivion",
+      "url": "https://www.cloudbet.com/en/casino/play/peterandsons/unboxingoblivion_ps",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/242251a6-9bdf-4dc0-a22f-cd77eacdf512.png",
+      "id": "unboxingoblivion_ps",
+      "category": "new-releases"
+    },
+    {
+      "name": "Craps",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/craps_cb",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/1c3c5a7e-2bac-48b1-b315-e787b6b3ed90.png",
+      "id": "craps_cb",
+      "category": "new-releases"
+    },
+    {
+      "name": "Grand Bet Auto",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/grandbetauto_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/a071102a-8d7f-43cf-b6b2-eac74afae9b0.jpg",
+      "id": "grandbetauto_joy",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fire in the Hole 4",
+      "url": "https://www.cloudbet.com/en/casino/play/nolimitcity/fireintheholefour_nlc",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/7581f44b-a133-4639-a4f8-c1b12a33c798.png",
+      "id": "fireintheholefour_nlc",
+      "category": "new-releases"
+    },
+    {
+      "name": "4 Mine Carts",
+      "url": "https://www.cloudbet.com/en/casino/play/3oaks/fourminecarts_oak",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/9ee41619-4874-4d52-8cb6-4a5a8a2e29be.png",
+      "id": "fourminecarts_oak",
+      "category": "new-releases"
+    },
+    {
+      "name": "Buried by Night",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/buriedbynight_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/4945fe85-1c80-4a6f-aa0b-df1f049c1753.png",
+      "id": "buriedbynight_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Black Friday Madness",
+      "url": "https://www.cloudbet.com/en/casino/play/bgaming/blackfridaymadness_bg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/06236586-0f75-4d45-aca6-703389fc9f01.png",
+      "id": "blackfridaymadness_bg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Khonsu Merge Up",
+      "url": "https://www.cloudbet.com/en/casino/play/bgaming/khonsumergeup_bg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/d603880f-a5b6-4dd7-acfc-a27fb0c0b9a1.png",
+      "id": "khonsumergeup_bg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Marlin Masters: Frozen Frenzy",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/marlinmastersfrozenfrenzy_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/bc46be26-b705-483f-81d9-afef8dbd6773.png",
+      "id": "marlinmastersfrozenfrenzy_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Le Clubber",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/leclubber_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/50a2f415-24e3-4f36-9714-a6a5f897b6a8.png",
+      "id": "leclubber_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Ore No Konbini",
+      "url": "https://www.cloudbet.com/en/casino/play/peterandsons/orenokonbini_ps",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/70862d02-ffea-4acb-90aa-8ebf7dd0546d.png",
+      "id": "orenokonbini_ps",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bingo",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/bingo_cb",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/2369ee64-ce0f-4664-92fd-d74ca3fb5d51.png",
+      "id": "bingo_cb",
+      "category": "new-releases"
+    },
+    {
+      "name": "Double Mummy’s Jewels 1000",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/doublemummysjewelsonethousand_pp",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/b7e0c74e-5962-4b95-bbae-21b9446995a8.png",
+      "id": "doublemummysjewelsonethousand_pp",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Bass Christmas Blast 1000",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/bigbasschristmasblastonethousand_pp",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/ba9a0317-b6a7-4b38-ba14-fe0ccbb28a67.png",
+      "id": "bigbasschristmasblastonethousand_pp",
+      "category": "new-releases"
+    },
+    {
+      "name": "4 Jungle Gems",
+      "url": "https://www.cloudbet.com/en/casino/play/3oaks/fourjunglegems_oak",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/5d4e29bc-470c-40b4-820c-788a846fd0c0.png",
+      "id": "fourjunglegems_oak",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hell Hot Volcano",
+      "url": "https://www.cloudbet.com/en/casino/play/endorphina/hellhotvolcano_en",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/41ed0d1f-2162-4a30-b3b8-c5af0590c831.png",
+      "id": "hellhotvolcano_en",
+      "category": "new-releases"
+    },
+    {
+      "name": "Zeus vs Hades POP",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/zeusvshadespop_pp",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/4d3578df-e93c-4957-aa7d-3b1fff41e531.png",
+      "id": "zeusvshadespop_pp",
+      "category": "new-releases"
+    },
+    {
+      "name": "Supernova Shooting Stars",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/supernovashootingstars_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/7e443dd2-2659-4754-94b6-35e4848b1c9d.png",
+      "id": "supernovashootingstars_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Croco Clover",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/crococlover_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/97a6018f-3f2e-473e-99b0-b2c8bebdf342.png",
+      "id": "crococlover_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Ghost Vision",
+      "url": "https://www.cloudbet.com/en/casino/play/hacksawgaming/ghostvision_hsg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/dd24006b-f8bb-4bc5-a39f-ba8697afcf55.png",
+      "id": "ghostvision_hsg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel Of Power",
+      "url": "https://www.cloudbet.com/en/casino/play/bgaming/wheelofpower_bg",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/7442e95f-9601-4361-8f10-793cca20bd1f.png",
+      "id": "wheelofpower_bg",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bar Neo Blackjack 5",
+      "url": "https://www.cloudbet.com/en/casino/play/winfinity/barneoblackjackfive_win",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/aaa9dd4a-58bf-4c02-b521-1d40f91ef52c.png",
+      "id": "barneoblackjackfive_win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chronos – Sands of Eternity",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/chronossandsofeternity_pp",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/42c391c3-31fd-4f6a-9ea6-7b785a5a60ab.png",
+      "id": "chronossandsofeternity_pp",
+      "category": "new-releases"
+    },
+    {
+      "name": "Mines",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/cloudbetmines",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/51d2adb8-8c64-41d8-b03e-7a6a1d394c47.png",
+      "id": "cloudbetmines",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Aviator",
+      "url": "https://www.cloudbet.com/en/casino/play/spribe/aviator",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/ccdf5f2a-5380-46af-91e0-e1f0679a3759.png",
+      "id": "aviator",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Speed Roulette",
+      "url": "https://www.cloudbet.com/en/casino/play/evolution/ev_speed_roulette",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/20c5c50b-19f9-4b90-8292-0a32e7baa139.png",
+      "id": "ev_speed_roulette",
+      "category": "trending-slots"
+    },
+    {
+      "name": "European Roulette",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/roulette_european_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/c1ca129c-65a8-4e7e-a8d8-7c92526f9b27.png",
+      "id": "roulette_european_joy",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Crazy Time",
+      "url": "https://www.cloudbet.com/en/casino/play/evolution/ev_crazy_time",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/b08890c6-9e9d-4f23-958c-6750edcbac96.png",
+      "id": "ev_crazy_time",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Dice",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/dice_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/7cd9c9c0-0ce2-4510-bc00-8f58d9e99964.png",
+      "id": "dice_joy",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sugar Rush 1000",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/sugarrushonethousand",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/73914179-38be-4cba-92d5-c4f98c2010b7.png",
+      "id": "sugarrushonethousand",
+      "category": "trending-slots"
+    },
+    {
+      "name": "XXXtreme Lightning Roulette",
+      "url": "https://www.cloudbet.com/en/casino/play/evolution/ev_xxxtreme_lightning_roulette",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/6eee6363-4a96-49f1-838a-adb2338d58c3.png",
+      "id": "ev_xxxtreme_lightning_roulette",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Super Speed Baccarat",
+      "url": "https://www.cloudbet.com/en/casino/play/evolution/superspeedbaccarat_ev",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/9ee81b21-d870-4ca6-9340-fea9d89ea7b0.png",
+      "id": "superspeedbaccarat_ev",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Blackjack Lobby",
+      "url": "https://www.cloudbet.com/en/casino/play/evolution/evolution_1",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/502d53a1-132e-49ef-b469-0310227240e1.png",
+      "id": "evolution_1",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Book of Golden Sands",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/bookofgoldensands",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/e3bacfda-42b9-4dd1-a769-e9de0692df9f.png",
+      "id": "bookofgoldensands",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Gates of Olympus 2500",
+      "url": "https://www.cloudbet.com/en/casino/play/pragmaticplay/gatesofolympustwothousandfivehundred_pp",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/faa49970-63bc-4e28-8d09-880b45ffad13.png",
+      "id": "gatesofolympustwothousandfivehundred_pp",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Grand Bet Auto",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/grandbetauto_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/a071102a-8d7f-43cf-b6b2-eac74afae9b0.jpg",
+      "id": "grandbetauto_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Bingo",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/bingo_cb",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/2369ee64-ce0f-4664-92fd-d74ca3fb5d51.png",
+      "id": "bingo_cb",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Craps",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/craps_cb",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/1c3c5a7e-2bac-48b1-b315-e787b6b3ed90.png",
+      "id": "craps_cb",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Mines",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/cloudbetmines",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/51d2adb8-8c64-41d8-b03e-7a6a1d394c47.png",
+      "id": "cloudbetmines",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Pump",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/pump_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/8a55ca38-3c60-49bc-8d8c-f1a2ce95d5ec.png",
+      "id": "pump_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Limbo",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/limbo_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/73db26c7-df4c-4acf-bcac-cf3e306aebc4.png",
+      "id": "limbo_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/keno_cb",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/40880619-4f10-4537-8f6f-4a8e1027112b.png",
+      "id": "keno_cb",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/keno_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/fbd853ef-1a32-4381-a816-19070308add1.png",
+      "id": "keno_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/blackjack_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/64b7eb1f-f38c-49c6-92f7-9d2f8a4478d9.png",
+      "id": "blackjack_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Dice",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/dice_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/7cd9c9c0-0ce2-4510-bc00-8f58d9e99964.png",
+      "id": "dice_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Baccarat",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/baccarat_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/0c21eaac-2422-4da0-a71a-ac5d4e838c2e.png",
+      "id": "baccarat_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Hi Lo",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/hilo_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/681dee43-3363-4173-844f-af0fe5d503f3.png",
+      "id": "hilo_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Dice",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/dice_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/7cd9c9c0-0ce2-4510-bc00-8f58d9e99964.png",
+      "id": "dice_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/plinko_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/374662e4-be21-43fe-b3fe-30af9b438672.png",
+      "id": "plinko_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Coinflip",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/coinflip_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/96b6a583-d924-494d-bdc6-d34ded5aaa67.png",
+      "id": "coinflip_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "American Roulette",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/roulette_american_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/aa8ee670-e034-4632-b496-d8f56ebad48e.png",
+      "id": "roulette_american_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "European Roulette",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/roulette_european_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/c1ca129c-65a8-4e7e-a8d8-7c92526f9b27.png",
+      "id": "roulette_european_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "FEARSHOT: Phantom Mansion",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/fearshotphantommansion_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/dcab156b-df0e-4040-8123-3d39535bf966.png",
+      "id": "fearshotphantommansion_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Roadster Thrust",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/roadsterthrust_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/4f725639-ee5b-4705-ad12-e7f52b6aa624.png",
+      "id": "roadsterthrust_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Crash",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/crash_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/fe448dc9-fde6-4e61-85df-f14b9d20ff5f.png",
+      "id": "crash_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Cross The Road",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/crosstheroad_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/b8c7ed4e-6474-467c-b147-5c81c35be3db.png",
+      "id": "crosstheroad_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Dragon’s Tower",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/dragonstower_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/f816e447-09fa-478d-85e9-a9ca127f83d1.png",
+      "id": "dragonstower_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Slider",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/slider_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/f6091c99-6552-4379-a489-d8f8cb74afa9.png",
+      "id": "slider_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Cross the Lake",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/crossthelake_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/a2f2f35a-fba4-4d87-9312-7003af578df9.png",
+      "id": "crossthelake_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Video Poker",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/videopoker_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/f49e0c5c-3176-41ac-8d1b-9ff674a003be.png",
+      "id": "videopoker_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Advance dice",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/advancedice_cloudbet",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/a3923e0b-88d1-43c0-b4d9-3b9a094d07a0.png",
+      "id": "advancedice_cloudbet",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Dice Golden Ticket",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/dicegoldenticket_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/f71fe43f-3787-47bc-ada0-eb40a46ab4d5.png",
+      "id": "dicegoldenticket_joy",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Diamonds",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/diamonds_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/b67746d7-af92-4ab9-9f26-1334f24b995c.png",
+      "id": "diamonds_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "Wheel",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/wheel_cloud",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/45fd4036-8440-4541-a77e-1a98f4a14110.png",
+      "id": "wheel_cloud",
+      "category": "cloudbet-originals"
+    },
+    {
+      "name": "World Tour Football",
+      "url": "https://www.cloudbet.com/en/casino/play/cloudbet/world_tour_football_joy",
+      "thumb": "https://res.cloudinary.com/betengine/image/upload/f_auto,q_auto:good,dpr_auto,w_250/casino-hub-files/3701eebb-7479-4876-90c4-636f8a2fec69.png",
+      "id": "world_tour_football_joy",
+      "category": "cloudbet-originals"
+    }
+  ]
+}

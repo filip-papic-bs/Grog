@@ -1,0 +1,439 @@
+{
+  "casino": "BetFury",
+  "category": "betfury",
+  "capturedAt": "2026-12-02T05:31:05.713Z",
+  "games": [
+    {
+      "name": "FuryInParis",
+      "url": "https://bf1.io/casino/games/furyinparis",
+      "id": 22,
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel of Gods",
+      "url": "https://bf1.io/casino/games/wheel-of-gods-by-bgaming",
+      "id": "bgmng:WheelOfGods",
+      "category": "new-releases"
+    },
+    {
+      "name": "Gladiator 1000",
+      "url": "https://bf1.io/casino/games/gladiator-1000-by-uppercut",
+      "id": "uppercut/gladiator-1000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Kung Fu Cluck",
+      "url": "https://bf1.io/casino/games/kung-fu-cluck-by-uppercut",
+      "id": "uppercut/kung-fu-cluck",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bling Blitz Power Nudge",
+      "url": "https://bf1.io/casino/games/bling-blitz-power-nudge-by-bgaming",
+      "id": "bgmng:BlingBlitzPowerNudge",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Boom",
+      "url": "https://bf1.io/casino/games/big-boom-by-uppercut",
+      "id": "uppercut/big-boom",
+      "category": "new-releases"
+    },
+    {
+      "name": "DJ Wilds",
+      "url": "https://bf1.io/casino/games/dj-wilds-by-uppercut",
+      "id": "uppercut/dj-wilds",
+      "category": "new-releases"
+    },
+    {
+      "name": "3D Plinko 10000x",
+      "url": "https://bf1.io/casino/games/3d-plinko-10000x-by-coreffect-interactive",
+      "id": "coreffect-interactive/3d-plinko-10000x",
+      "category": "new-releases"
+    },
+    {
+      "name": "Super Jungle",
+      "url": "https://bf1.io/casino/games/super-jungle-by-endorphina",
+      "id": "d5a430cd4d5e47f3b80f3674613cf413",
+      "category": "new-releases"
+    },
+    {
+      "name": "10 Glowing Crown: BeLucky",
+      "url": "https://bf1.io/casino/games/10-glowing-crown-belucky-by-beplay",
+      "id": "beplay:10GlowingCrownBeLucky",
+      "category": "new-releases"
+    },
+    {
+      "name": "Lucky Jaguar Ultimate",
+      "url": "https://bf1.io/casino/games/lucky-jaguar-ultimate-by-tada-gaming",
+      "id": "tadagaming:LuckyJaguarUltimate",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel Of Power",
+      "url": "https://bf1.io/casino/games/wheel-of-power-by-bgaming",
+      "id": "bgmng:WheelOfPower",
+      "category": "new-releases"
+    },
+    {
+      "name": "Black Friday Madness",
+      "url": "https://bf1.io/casino/games/black-friday-madness-by-bgaming",
+      "id": "bgmng:BlackFridayMadness",
+      "category": "new-releases"
+    },
+    {
+      "name": "Cash'n'Fruits 40",
+      "url": "https://bf1.io/casino/games/cashnfruits-40-by-1spin4win",
+      "id": "1spin4win:CashnFruits40",
+      "category": "new-releases"
+    },
+    {
+      "name": "Gift Rush Merge Up",
+      "url": "https://bf1.io/casino/games/gift-rush-merge-up-by-bgaming",
+      "id": "bgmng:GiftRushMergeUp",
+      "category": "new-releases"
+    },
+    {
+      "name": "CROESUS CURSE",
+      "url": "https://bf1.io/casino/games/croesus-curse-by-tada-gaming",
+      "id": "tadagaming:CROESUSCURSE",
+      "category": "new-releases"
+    },
+    {
+      "name": "Zeus vs Hades POP",
+      "url": "https://bf1.io/casino/games/zeus-vs-hades-pop-by-pragmatic-play",
+      "id": "vs10zsvhdspp",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chronos - Sands of Eternity",
+      "url": "https://bf1.io/casino/games/chronos-sands-of-eternity-by-pragmatic-play",
+      "id": "vs20clock",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fortune Hook 1000",
+      "url": "https://bf1.io/casino/games/fortune-hook-1000-by-tada-gaming",
+      "id": "tadagaming:FortuneHook1000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Double Mummy's Jewels 1000",
+      "url": "https://bf1.io/casino/games/double-mummys-jewels-1000-by-pragmatic-play",
+      "id": "vswaysmjwld",
+      "category": "new-releases"
+    },
+    {
+      "name": "Jewels of Ra",
+      "url": "https://bf1.io/casino/games/jewels-of-ra-by-pragmatic-play",
+      "id": "vswaysjwofra",
+      "category": "new-releases"
+    },
+    {
+      "name": "X500 HOT",
+      "url": "https://bf1.io/casino/games/x500-hot-by-tada-gaming",
+      "id": "tadagaming:X500HOT",
+      "category": "new-releases"
+    },
+    {
+      "name": "Formula x10000",
+      "url": "https://bf1.io/casino/games/formula-x10000-by-bgaming",
+      "id": "bgmng:FormulaX10000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Bass Christmas Blast 1000",
+      "url": "https://bf1.io/casino/games/big-bass-christmas-blast-1000-by-pragmatic-play",
+      "id": "vs10bbcbls1000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Super Golden Spins",
+      "url": "https://bf1.io/casino/games/super-golden-spins-by-pragmatic-play",
+      "id": "vs10gwheelst",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sweet Bonanza 1000",
+      "url": "https://bf1.io/casino/games/sweet-bonanza-1000-by-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/game_pic/rec/325/vs20fruitswx.png",
+      "id": "vs20fruitswx",
+      "category": "trending-slots"
+    },
+    {
+      "name": "The Dog House Megaways 1000",
+      "url": "https://bf1.io/casino/games/the-dog-house-megaways-1000-by-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/game_pic/rec/325/vswaysdh1000.png",
+      "id": "vswaysdh1000",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Aztec Clusters",
+      "url": "https://bf1.io/casino/games/aztec-clusters-by-bgaming",
+      "id": "bgmng:AztecClusters",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Fruit Million Respin",
+      "url": "https://bf1.io/casino/games/fruit-million-respin-by-bgaming",
+      "id": "bgmng:FruitMillionRespin",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Clash of Gods: Power Duel",
+      "url": "https://bf1.io/casino/games/clash-of-gods-anubis-vs-hades-by-bgaming",
+      "id": "bgmng:ClashofGodsAnubisvsHades",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Big Bass Vegas 1000",
+      "url": "https://bf1.io/casino/games/big-bass-vegas-1000-by-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/game_pic/rec/325/vs10bbveg1000.png",
+      "id": "vs10bbveg1000",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sweet Bonanza 2500",
+      "url": "https://bf1.io/casino/games/sweet-bonanza-2500-by-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/game_pic/rec/325/vs20swbon2500.png",
+      "id": "vs20swbon2500",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sugar Rush Super Scatter",
+      "url": "https://bf1.io/casino/games/sugar-rush-super-scatter-by-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/game_pic/rec/325/vs20sugrushss.png",
+      "id": "vs20sugrushss",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Gates of Olympus 2500",
+      "url": "https://bf1.io/casino/games/gates-of-olympus-2500-by-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/game_pic/rec/325/vs20olympmmd.png",
+      "id": "vs20olympmmd",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Reign of Dragons",
+      "url": "https://bf1.io/casino/games/reign-of-dragons-by-evoplay",
+      "id": "8a70d768acb44907ad4d3aa0fe204fb5",
+      "category": "trending-slots"
+    },
+    {
+      "name": "BetFury Greatest Catch",
+      "url": "https://bf1.io/casino/games/betfury-greatest-catch-by-evoplay",
+      "id": "fbe44661e1670b2f2fe16ce6bf9c6fb42c2bdf3b",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Greedy for Gold Power Hit",
+      "url": "https://bf1.io/casino/games/greedy-for-gold-power-hit-by-booming-games",
+      "id": "booming:GreedyforGoldPowerHit",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Wild Silverback",
+      "url": "https://bf1.io/casino/games/wild-silverback-by-booming-games",
+      "id": "booming:WildSilverback",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Vampires: Blood Moon",
+      "url": "https://bf1.io/casino/games/vampires-blood-moon-by-booming-games",
+      "id": "booming:VampiresBloodMoon",
+      "category": "trending-slots"
+    },
+    {
+      "name": "3x5 Royal Piggy: Hold The Spin Mobile",
+      "url": "https://bf1.io/casino/games/3x5-royal-piggy-hold-the-spin-by-gamzix",
+      "id": "80df1dad8ca04261a2c5cb0fd8265e82",
+      "category": "trending-slots"
+    },
+    {
+      "name": "3x3 Grand Crown: Hold the Spin Mobile",
+      "url": "https://bf1.io/casino/games/3x3-grand-crown-hold-the-spin-by-gamzix",
+      "id": "75431dde01468d62244298a9a066e27082f74f78",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Gold And Glory Hold and Win",
+      "url": "https://bf1.io/casino/games/gold-and-glory-hold-and-win-by-popiplay",
+      "id": "popiplay:GoldAndGloryHoldandWin",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Wild Wild Gold",
+      "url": "https://bf1.io/casino/games/wild-wild-gold-by-popiplay",
+      "id": "popiplay:WildWildGold",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Fish And Cash Arctic",
+      "url": "https://bf1.io/casino/games/fish-and-cash-arctic-by-popiplay",
+      "id": "popiplay:FishAndCashArctic",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Gates Of Anubis",
+      "url": "https://bf1.io/casino/games/gates-of-anubis-by-popiplay",
+      "id": "popiplay:GatesOfAnubis",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Le Fisherman Mobile",
+      "url": "https://bf1.io/casino/games/le-fisherman-by-hacksaw-gaming",
+      "id": "2e84029f897180239555b357650cc2bdc1bc3a77",
+      "category": "trending-slots"
+    },
+    {
+      "name": "The Luxe H.V. Mobile",
+      "url": "https://bf1.io/casino/games/the-luxe-hv-by-hacksaw-gaming",
+      "id": "3935e43e3a40df3995368358e2379b7d9c0a0106",
+      "category": "trending-slots"
+    },
+    {
+      "name": "RIP City Mobile",
+      "url": "https://bf1.io/casino/games/rip-city-by-hacksaw-gaming",
+      "id": "d7efd87cfa1b41cf868ae0b9e29c885b",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Dork Unit 96% Mobile",
+      "url": "https://bf1.io/casino/games/dork-unit-96-by-hacksaw-gaming",
+      "id": "f8991e18622bbc82fad22ae8ca72cab8e3d48bde",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Bonanza Trillion",
+      "url": "https://bf1.io/casino/games/bonanza-trillion-by-bgaming",
+      "id": "bgmng:BonanzaTrillion",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Aztec Magic Bonanza",
+      "url": "https://bf1.io/casino/games/aztec-magic-bonanza-by-bgaming",
+      "id": "bgmng:AztecMagicBonanza",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Wild Tiger",
+      "url": "https://bf1.io/casino/games/wild-tiger-by-bgaming",
+      "id": "bgmng:WildTiger",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sugar Merge Up",
+      "url": "https://bf1.io/casino/games/sugar-merge-up-by-bgaming",
+      "id": "bgmng:SugarMergeUp",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Lucky Streak 1000",
+      "url": "https://bf1.io/casino/games/lucky-streak-1000-by-endorphina",
+      "id": "599e4c1bdb5810de6b350861ccc7ffd48ac2cdc5",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Hell Hot 100",
+      "url": "https://bf1.io/casino/games/hell-hot-100-by-endorphina",
+      "id": "17d81b360492017b21a10b42544ee73ff3281707",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Burning Coins 100",
+      "url": "https://bf1.io/casino/games/burning-coins-100-by-endorphina",
+      "id": "57a2e0febaa97c654af8ad77cc613f5477ee8b89",
+      "category": "trending-slots"
+    },
+    {
+      "name": "3 Witch Pots",
+      "url": "https://bf1.io/casino/games/3-witch-pots-by-endorphina",
+      "id": "3eed0db93300b1759e8dd2edfe5862ada1086eaf",
+      "category": "trending-slots"
+    },
+    {
+      "name": "BetFury's Fire Queen",
+      "url": "https://bf1.io/casino/games/betfurys-fire-queen-by-spinomenal",
+      "id": "spnmnl:BetFurysFireQueen",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Lucky Barrel Tavern",
+      "url": "https://bf1.io/casino/games/lucky-barrel-tavern-by-belatra-games",
+      "id": "belatra:LuckyBarrelTavern",
+      "category": "trending-slots"
+    },
+    {
+      "name": "7 Days The Spanish Armada",
+      "url": "https://bf1.io/casino/games/7-days-the-spanish-armada-by-belatra-games",
+      "id": "belatra:7DaysTheSpanishArmada",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Hell Hot 1000",
+      "url": "https://bf1.io/casino/games/hell-hot-1000-by-endorphina",
+      "id": "72537e9b1d6ff18a08fcc27c725b3c80275f0a3c",
+      "category": "trending-slots"
+    },
+    {
+      "name": "5 Witch Pots",
+      "url": "https://bf1.io/casino/games/5-witch-pots-by-endorphina",
+      "id": "3a66cacb14fc45498742c5f479077863",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Crown Coins",
+      "url": "https://bf1.io/casino/games/crown-coins-by-endorphina",
+      "id": "8d096d68102b4f6b0911b36b3282e2e858d20fed",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Digger's Fortune",
+      "url": "https://bf1.io/casino/games/diggers-fortune-by-belatra-games",
+      "id": "belatra:DiggersFortune",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Lady Wolf Moon",
+      "url": "https://bf1.io/casino/games/lady-wolf-moon-by-bgaming",
+      "id": "bgmng:LuckyLadyMoon",
+      "category": "trending-slots"
+    },
+    {
+      "name": "LiteCrash",
+      "url": "https://bf1.io/casino/games/litecrash",
+      "id": 20,
+      "category": "betfury-originals"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://bf1.io/casino/games/roulette",
+      "id": 18,
+      "category": "betfury-originals"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://bf1.io/casino/games/blackjack",
+      "id": 19,
+      "category": "betfury-originals"
+    },
+    {
+      "name": "FuryPharaoh",
+      "url": "https://bf1.io/casino/games/furypharaoh",
+      "id": 17,
+      "category": "betfury-originals"
+    },
+    {
+      "name": "FuryHeist",
+      "url": "https://bf1.io/casino/games/furyheist",
+      "id": 21,
+      "category": "betfury-originals"
+    },
+    {
+      "name": "FuryInParis",
+      "url": "https://bf1.io/casino/games/furyinparis",
+      "id": 22,
+      "category": "betfury-originals"
+    }
+  ]
+}

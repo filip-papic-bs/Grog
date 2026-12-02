@@ -1,0 +1,267 @@
+{
+  "casino": "Gamdom",
+  "category": "gamdom",
+  "capturedAt": "2026-12-02T05:31:09.537Z",
+  "games": [
+    {
+      "name": "Blackjack",
+      "url": "https://gamdom.com/casino/blackjack-gamdom-originals",
+      "thumb": "https://gamdom.combd43f0e5-9ddb-4065-b981-7ae85cec3bab-image_thumb.avif",
+      "id": "ours_blackjack",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Limbo",
+      "url": "https://gamdom.com/casino/limbo-gamdom-originals",
+      "thumb": "https://gamdom.come71afb90-9e60-49c4-863d-e261c72ab8c9-image_thumb.avif",
+      "id": "ours_limbo",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://gamdom.com/casino/keno-gamdom-originals",
+      "thumb": "https://gamdom.com11cac236-aeea-4e2a-a36d-1e3f38c2c61c-image_thumb.avif",
+      "id": "ours_keno",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Dice",
+      "url": "https://gamdom.com/casino/dice-gamdom-originals",
+      "thumb": "https://gamdom.com8b46a6d4-e235-4a6e-af43-69cb85b0c604-image_thumb.avif",
+      "id": "internal_dice",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Mines",
+      "url": "https://gamdom.com/casino/mines-gamdom-originals",
+      "thumb": "https://gamdom.comb2607dc6-df9b-4a82-92d2-293f449e501d-image_thumb.avif",
+      "id": "ours_mines",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://gamdom.com/casino/plinko-gamdom-originals",
+      "thumb": "https://gamdom.coma87544c0-cb19-468a-a7c6-74d54e3ef3bb-image_thumb.avif",
+      "id": "ours_plinko",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Crash",
+      "url": "https://gamdom.com/casino/crash-gamdom-originals",
+      "thumb": "https://gamdom.coma9acdeb6-4d6b-4951-9ca8-84d0de02891c-image_thumb.avif",
+      "id": "internal_crash",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://gamdom.com/casino/roulette-gamdom-originals",
+      "thumb": "https://gamdom.comf490eeb4-77c0-447a-892d-77f087d7ec81-image_thumb.avif",
+      "id": "internal_roulette",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Hilo",
+      "url": "https://gamdom.com/casino/hilo-gamdom-originals",
+      "thumb": "https://gamdom.com52b2c88b-1cf1-4a8f-82e9-25ed92710299-image_thumb.avif",
+      "id": "internal_hilo",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Twist",
+      "url": "https://gamdom.com/casino/twist-gamdom-originals",
+      "thumb": "https://gamdom.com160fde84-24c2-4251-ba1e-ab24d6f7a8b2-image_thumb.avif",
+      "id": "ours_twist",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Pocket Dice",
+      "url": "https://gamdom.com/casino/pocket-dice-gamdom-originals",
+      "thumb": "https://gamdom.com46e890e9-eb68-4396-8941-667b70f83526-image_thumb.avif",
+      "id": "ours_pocket_dice",
+      "category": "gamdom-originals"
+    },
+    {
+      "name": "Tanked 3: First Blood 2",
+      "url": "https://gamdom.com/casino/tanked-3-first-blood-2-nolimit-city",
+      "thumb": "https://cdn.hub88.io/nlc/nlc_tanked3firstblood2.jpg",
+      "id": "nlc_tanked3firstblood2",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Buried By Night",
+      "url": "https://gamdom.com/casino/buried-by-night-hacksaw-gaming",
+      "id": "hsg_direct_2577",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sugar Megarush",
+      "url": "https://gamdom.com/casino/sugar-megarush-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/gs2c/common/lobby/v1/apps/slots-lobby-assets/vs20mgsugarush/vs20mgsugarush_325x234_NB.png",
+      "id": "pp_direct_vs20mgsugarush",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Le Prechaun",
+      "url": "https://gamdom.com/casino/le-prechaun-hacksaw-gaming",
+      "id": "hsg_direct_2413",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Santa's Workhouse",
+      "url": "https://gamdom.com/casino/santas-workhouse-kitsune-studios",
+      "id": "hsg_direct_2860",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Gates of Olympus 2500",
+      "url": "https://gamdom.com/casino/gates-of-olympus-2500-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/gs2c/common/lobby/v1/apps/slots-lobby-assets/vs20olympmmd/vs20olympmmd_325x234_NB.png",
+      "id": "pp_direct_vs20olympmmd",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Bones & Whiskers",
+      "url": "https://gamdom.com/casino/bones-whiskers-just-slots",
+      "thumb": "https://cdn.hub88.io/js/js_boneswhiskers.jpg",
+      "id": "js_boneswhiskers",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Dork Unit",
+      "url": "https://gamdom.com/casino/dork-unit-hacksaw-gaming",
+      "id": "hsg_direct_1172",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sweet Bonanza 2500",
+      "url": "https://gamdom.com/casino/sweet-bonanza-2500-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/gs2c/common/lobby/v1/apps/slots-lobby-assets/vs20swbon2500/vs20swbon2500_325x234_NB.png",
+      "id": "pp_direct_vs20swbon2500",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Killer Night",
+      "url": "https://gamdom.com/casino/killer-night-pragmatic-play",
+      "thumb": "https://common-static.ppgames.net/gs2c/common/lobby/v1/apps/slots-lobby-assets/vs15killerp/vs15killerp_325x234_NB.png",
+      "id": "pp_direct_vs15killerp",
+      "category": "trending-slots"
+    },
+    {
+      "name": "War Whore",
+      "url": "https://gamdom.com/casino/war-whore-wicked-games",
+      "id": "wicked_ww",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Crypto Bro",
+      "url": "https://gamdom.com/casino/crypto-bro-avatarux",
+      "thumb": "https://gamdom.com/static/dyn/cdn_images/07fe9174-5454-4c36-b4dc-b32f50647c32-cdn_images.jpg",
+      "id": "avx_cryptobro",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Nuclear Farm",
+      "url": "https://gamdom.com/casino/nuclear-farm-ludo-land",
+      "thumb": "https://static.ludoland.cloud/g/thumb/nuclear_farm.png",
+      "id": "ludoland_nuclear_farm",
+      "category": "new-releases"
+    },
+    {
+      "name": "High Caliber",
+      "url": "https://gamdom.com/casino/high-caliber-bad-decision",
+      "thumb": "https://studio.engine.io/api/asset/image/01a22f57-e02c-7a24-89bd-32fa6310970f",
+      "id": "stakeengine_studio:bad-decision:high-caliber",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hellmageddon",
+      "url": "https://gamdom.com/casino/hellmageddon-hacksaw-gaming",
+      "id": "hsg_direct_2521",
+      "category": "new-releases"
+    },
+    {
+      "name": "Frozen Treasure",
+      "url": "https://gamdom.com/casino/frozen-treasure-knockout-labs",
+      "thumb": "https://studio.engine.io/api/asset/image/01a2314c-bb96-7de4-a3cf-0e1eaf89c025",
+      "id": "stakeengine_studio:knockout-labs:frozen-treasure",
+      "category": "new-releases"
+    },
+    {
+      "name": "Roached",
+      "url": "https://gamdom.com/casino/roached-provably-random",
+      "thumb": "https://studio.engine.io/api/asset/image/01a1fe7c-a384-775b-9e51-9653070be111",
+      "id": "stakeengine_studio:provably-random:roached",
+      "category": "new-releases"
+    },
+    {
+      "name": "Huff & Puff CollectR 2",
+      "url": "https://gamdom.com/casino/huff-puff-collectr-2-elk-studios",
+      "thumb": "https://thumbs.alea.com/6426ba17_elk-studios_huff-puff-collectr-2_400x300.webp",
+      "id": "alea34902",
+      "category": "new-releases"
+    },
+    {
+      "name": "100 Extra Crown Mystery Pot",
+      "url": "https://gamdom.com/casino/100-extra-crown-mystery-pot-amusnet",
+      "thumb": "https://thumbs.alea.com/a48f4919_amusnet_100-extra-crown-mystery-pot_400x300.webp",
+      "id": "alea34880",
+      "category": "new-releases"
+    },
+    {
+      "name": "Virtual Russian Poker",
+      "url": "https://gamdom.com/casino/virtual-russian-poker-amusnet",
+      "thumb": "https://thumbs.alea.com/9563cb82_amusnet_virtual-russian-poker_400x300.webp",
+      "id": "alea35440",
+      "category": "new-releases"
+    },
+    {
+      "name": "Russian Poker live",
+      "url": "https://gamdom.com/casino/russian-poker-live-amusnet",
+      "thumb": "https://thumbs.alea.com/74810435_amusnet_russian-poker-live_400x300.webp",
+      "id": "alea35444",
+      "category": "new-releases"
+    },
+    {
+      "name": "100 Glossy Hot",
+      "url": "https://gamdom.com/casino/100-glossy-hot-amusnet",
+      "thumb": "https://thumbs.alea.com/07b6e3dc_amusnet_100-glossy-hot_400x300.webp",
+      "id": "alea34878",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bison Charge",
+      "url": "https://gamdom.com/casino/bison-charge-amusnet",
+      "thumb": "https://thumbs.alea.com/1d3623e4_amusnet_bison-charge_400x300.webp",
+      "id": "alea34879",
+      "category": "new-releases"
+    },
+    {
+      "name": "20 Lucky Wilds Hot",
+      "url": "https://gamdom.com/casino/20-lucky-wilds-hot-amusnet",
+      "thumb": "https://thumbs.alea.com/a78498ad_amusnet_20-lucky-wilds-hot_400x300.webp",
+      "id": "alea34881",
+      "category": "new-releases"
+    },
+    {
+      "name": "Crazy Red Nesting Season",
+      "url": "https://gamdom.com/casino/crazy-red-nesting-season-amusnet",
+      "thumb": "https://thumbs.alea.com/e9d2bcf1_amusnet_crazy-red-nesting-season_400x300.webp",
+      "id": "alea35445",
+      "category": "new-releases"
+    },
+    {
+      "name": "Jingle Reels",
+      "url": "https://gamdom.com/casino/jingle-reels-caleta-gaming",
+      "thumb": "https://cdn.hub88.io/clt/clt_jinglereels.jpg",
+      "id": "clt_jinglereels",
+      "category": "new-releases"
+    },
+    {
+      "name": "Candy Clumps",
+      "url": "https://gamdom.com/casino/candy-clumps-creative-city",
+      "thumb": "https://studio.engine.io/api/asset/image/01a23139-3a4f-75e9-81ae-02f353fc8950",
+      "id": "stakeengine_studio:creative-city:candy-clumps",
+      "category": "new-releases"
+    }
+  ]
+}

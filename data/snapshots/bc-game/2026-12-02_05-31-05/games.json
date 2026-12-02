@@ -1,0 +1,637 @@
+{
+  "casino": "BC.Game",
+  "category": "bc.game",
+  "capturedAt": "2026-12-02T05:31:05.513Z",
+  "games": [
+    {
+      "name": "Cluck & Crash",
+      "url": "https://bc.game/game/cluck-crash-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/bb3f7c902f.png",
+      "id": "cluck-crash-by-croco-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Ghostly Mansion",
+      "url": "https://bc.game/game/ghostly-mansion-by-backseat-gaming",
+      "thumb": "https://imgxcut.com/game/image/31d7460dc3.png",
+      "id": "ghostly-mansion-by-backseat-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Rattle Fiesta",
+      "url": "https://bc.game/game/rattle-fiesta-by-ygr",
+      "thumb": "https://imgxcut.com/game/image/15e4e77a91.png",
+      "id": "rattle-fiesta-by-ygr",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Royal Bags: Christmas Edition",
+      "url": "https://bc.game/game/3-royal-bags-christmas-edition-by-platipus",
+      "thumb": "https://imgxcut.com/game/image/2e9a7b5c8c.png",
+      "id": "3-royal-bags-christmas-edition-by-platipus",
+      "category": "new-releases"
+    },
+    {
+      "name": "The Shopaholic",
+      "url": "https://bc.game/game/the-shopaholic-by-betsoft",
+      "thumb": "https://imgxcut.com/game/image/7d0bcc2d50.png",
+      "id": "the-shopaholic-by-betsoft",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel of Gods",
+      "url": "https://bc.game/game/wheel-of-gods-by-bgaming",
+      "thumb": "https://imgxcut.com/game/image/401226e9d9.png",
+      "id": "wheel-of-gods-by-bgaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Thunder Zeus",
+      "url": "https://bc.game/game/thunder-zeus-by-jdb",
+      "thumb": "https://imgxcut.com/game/image/03d11c18c9.png",
+      "id": "thunder-zeus-by-jdb",
+      "category": "new-releases"
+    },
+    {
+      "name": "Mahjong God WILD LOCK",
+      "url": "https://bc.game/game/mahjong-god-wild-lock-by-jdb",
+      "thumb": "https://imgxcut.com/game/image/78c8e3b53b.png",
+      "id": "mahjong-god-wild-lock-by-jdb",
+      "category": "new-releases"
+    },
+    {
+      "name": "Nile Crocodile",
+      "url": "https://bc.game/game/nile-crocodile-by-popok-gaming",
+      "thumb": "https://imgxcut.com/game/image/9e03b4e5f6.png",
+      "id": "nile-crocodile-by-popok-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "ODIN'S FURY",
+      "url": "https://bc.game/game/odin-s-fury-by-funta-gaming",
+      "thumb": "https://imgxcut.com/game/image/02dd27eee9.png",
+      "id": "odin-s-fury-by-funta-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Re: Wasteland",
+      "url": "https://bc.game/game/re-wasteland-by-funta-gaming",
+      "thumb": "https://imgxcut.com/game/image/40d549aaa0.png",
+      "id": "re-wasteland-by-funta-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Royal Lion Delights",
+      "url": "https://bc.game/game/royal-lion-delights-by-pg-soft",
+      "thumb": "https://imgxcut.com/game/image/31e7c1c6c3.png",
+      "id": "royal-lion-delights-by-pg-soft",
+      "category": "new-releases"
+    },
+    {
+      "name": "Book Of Xmas 4",
+      "url": "https://bc.game/game/book-of-xmas-4-by-spinomenal",
+      "thumb": "https://imgxcut.com/game/image/72e70cfd29.png",
+      "id": "book-of-xmas-4-by-spinomenal",
+      "category": "new-releases"
+    },
+    {
+      "name": "Billionaire Riches",
+      "url": "https://bc.game/game/billionaire-riches-by-spinomenal",
+      "thumb": "https://imgxcut.com/game/image/9c6553ec90.png",
+      "id": "billionaire-riches-by-spinomenal",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fruits & Gifts",
+      "url": "https://bc.game/game/fruits-gifts-by-spinomenal",
+      "thumb": "https://imgxcut.com/game/image/e08bbf3b49.png",
+      "id": "fruits-gifts-by-spinomenal",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Money Piggy - Hold & Hit 3x3",
+      "url": "https://bc.game/game/big-money-piggy-hold-hit-3x3-by-spinomenal",
+      "thumb": "https://imgxcut.com/game/image/937ccb260b.png",
+      "id": "big-money-piggy-hold-hit-3x3-by-spinomenal",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chubby Dragon",
+      "url": "https://bc.game/game/chubby-dragon-by-backseat-gaming",
+      "thumb": "https://imgxcut.com/game/image/7091d69cb4.png",
+      "id": "chubby-dragon-by-backseat-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Mystic Frenzy",
+      "url": "https://bc.game/game/mystic-frenzy-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/33fea65d4f.png",
+      "id": "mystic-frenzy-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Inca Lost Treasure",
+      "url": "https://bc.game/game/inca-lost-treasure-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/9353c242a3.png",
+      "id": "inca-lost-treasure-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Break Through Lock 2 Spin",
+      "url": "https://bc.game/game/break-through-lock-2-spin-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/1ea0a6ade2.png",
+      "id": "break-through-lock-2-spin-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Double Happiness",
+      "url": "https://bc.game/game/double-happiness-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/bf7e8d4b28.png",
+      "id": "double-happiness-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Cantonese Fried Noodles",
+      "url": "https://bc.game/game/cantonese-fried-noodles-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/c15d543abb.png",
+      "id": "cantonese-fried-noodles-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Piggy Bank Machine",
+      "url": "https://bc.game/game/piggy-bank-machine-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/4f643650a8.png",
+      "id": "piggy-bank-machine-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "5 Heroes",
+      "url": "https://bc.game/game/5-heroes-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/35bae8c65b.png",
+      "id": "5-heroes-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Unicorn Party",
+      "url": "https://bc.game/game/unicorn-party-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/ef42ce7542.png",
+      "id": "unicorn-party-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Space Colonization",
+      "url": "https://bc.game/game/space-colonization-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/6685af44e7.png",
+      "id": "space-colonization-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Lunar Howl",
+      "url": "https://bc.game/game/lunar-howl-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/f6398f3682.png",
+      "id": "lunar-howl-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Deep Sea Monster",
+      "url": "https://bc.game/game/deep-sea-monster-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/71b57d8858.png",
+      "id": "deep-sea-monster-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Area 51 Lock 2 Spin",
+      "url": "https://bc.game/game/area-51-lock-2-spin-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/c53510405c.png",
+      "id": "area-51-lock-2-spin-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Kick Cash Monkey",
+      "url": "https://bc.game/game/kick-cash-monkey-by-ka-gaming",
+      "thumb": "https://imgxcut.com/game/image/ad25130cba.png",
+      "id": "kick-cash-monkey-by-ka-gaming",
+      "category": "new-releases"
+    },
+    {
+      "name": "Cluck & Crash",
+      "url": "https://bc.game/game/cluck-crash-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/bb3f7c902f.png",
+      "id": "cluck-crash-by-croco-gaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Shark Goes Wild",
+      "url": "https://bc.game/game/shark-goes-wild-by-backseat-gaming",
+      "thumb": "https://imgxcut.com/game/image/6fd7b0874a.png",
+      "id": "shark-goes-wild-by-backseat-gaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "CRAZY BUFFALO",
+      "url": "https://bc.game/game/crazy-buffalo-by-fa-chai",
+      "thumb": "https://imgxcut.com/game/image/9f09490da1.png",
+      "id": "crazy-buffalo-by-fa-chai",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Deadliest Sea",
+      "url": "https://bc.game/game/deadliest-sea-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/89d619aa52.png",
+      "id": "deadliest-sea-by-croco-gaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Duel at Dawn",
+      "url": "https://bc.game/game/duel-at-dawn-by-hacksaw",
+      "thumb": "https://imgxcut.com/game/image/a9ba6e65cf.png",
+      "id": "duel-at-dawn-by-hacksaw",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Voltage Blitz Heat Rush",
+      "url": "https://bc.game/game/voltage-blitz-heat-rush-by-ruby-play",
+      "thumb": "https://imgxcut.com/game/image/a277ad2f27.png",
+      "id": "voltage-blitz-heat-rush-by-ruby-play",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Mahjong God WILD LOCK",
+      "url": "https://bc.game/game/mahjong-god-wild-lock-by-jdb",
+      "thumb": "https://imgxcut.com/game/image/78c8e3b53b.png",
+      "id": "mahjong-god-wild-lock-by-jdb",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Druid's Fortune",
+      "url": "https://bc.game/game/druid-s-fortune-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/5b5ce96ff2.png",
+      "id": "druid-s-fortune-by-croco-gaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Fire Forge",
+      "url": "https://bc.game/game/fire-forge-by-microgaming",
+      "thumb": "https://imgxcut.com/game/image/016b7b98fe.png",
+      "id": "fire-forge-by-microgaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "SUPER ELEMENTS 2",
+      "url": "https://bc.game/game/super-elements-2-by-fa-chai",
+      "thumb": "https://imgxcut.com/game/image/1d1e0f29bb.png",
+      "id": "super-elements-2-by-fa-chai",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Voltage Blitz Rapid Boost",
+      "url": "https://bc.game/game/voltage-blitz-rapid-boost-by-ruby-play",
+      "thumb": "https://imgxcut.com/game/image/6bf0bc5b04.png",
+      "id": "voltage-blitz-rapid-boost-by-ruby-play",
+      "category": "trending-slots"
+    },
+    {
+      "name": "KONG ISLAND",
+      "url": "https://bc.game/game/kong-island-by-fa-chai",
+      "thumb": "https://imgxcut.com/game/image/6e228157a3.png",
+      "id": "kong-island-by-fa-chai",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Rattle Fiesta",
+      "url": "https://bc.game/game/rattle-fiesta-by-ygr",
+      "thumb": "https://imgxcut.com/game/image/15e4e77a91.png",
+      "id": "rattle-fiesta-by-ygr",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Surrender Multihand Blackjack",
+      "url": "https://bc.game/game/surrender-multihand-blackjack-by-bgaming",
+      "thumb": "https://imgxcut.com/game/image/57bf0459cf.png",
+      "id": "surrender-multihand-blackjack-by-bgaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Fortune Mouse",
+      "url": "https://bc.game/game/fortune-mouse-by-pg-soft",
+      "thumb": "https://imgxcut.com/game/image/e3646d1628.png",
+      "id": "fortune-mouse-by-pg-soft",
+      "category": "trending-slots"
+    },
+    {
+      "name": "3 Rail Express: Hold & Win",
+      "url": "https://bc.game/game/3-rail-express-hold-win-by-penguin-king",
+      "thumb": "https://imgxcut.com/game/image/a71286ca99.png",
+      "id": "3-rail-express-hold-win-by-penguin-king",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Fortune Dragon",
+      "url": "https://bc.game/game/fortune-dragon-by-pg-soft",
+      "thumb": "https://imgxcut.com/game/image/a114c3dee9.png",
+      "id": "fortune-dragon-by-pg-soft",
+      "category": "trending-slots"
+    },
+    {
+      "name": "DJ BOOM BOOM",
+      "url": "https://bc.game/game/dj-boom-boom-by-fa-chai",
+      "thumb": "https://imgxcut.com/game/image/56b5c379db.png",
+      "id": "dj-boom-boom-by-fa-chai",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Ways of the Qilin",
+      "url": "https://bc.game/game/ways-of-the-qilin-by-pg-soft",
+      "thumb": "https://imgxcut.com/game/image/ad09cbeafa.png",
+      "id": "ways-of-the-qilin-by-pg-soft",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Wanted Dead or a Wild",
+      "url": "https://bc.game/game/wanted-dead-or-a-wild-by-hacksaw",
+      "thumb": "https://imgxcut.com/game/image/d5734f0c7b.png",
+      "id": "wanted-dead-or-a-wild-by-hacksaw",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Buried by Night",
+      "url": "https://bc.game/game/buried-by-night-by-hacksaw",
+      "thumb": "https://imgxcut.com/game/image/ee5ec612c2.png",
+      "id": "buried-by-night-by-hacksaw",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Le Gift Grabber",
+      "url": "https://bc.game/game/le-gift-grabber-by-hacksaw",
+      "thumb": "https://imgxcut.com/game/image/9affe99593.png",
+      "id": "le-gift-grabber-by-hacksaw",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Turbo Storm Tempest",
+      "url": "https://bc.game/game/turbo-storm-tempest-by-ruby-play",
+      "thumb": "https://imgxcut.com/game/image/457cbecd7e.png",
+      "id": "turbo-storm-tempest-by-ruby-play",
+      "category": "trending-slots"
+    },
+    {
+      "name": "J Mania Triple Jam",
+      "url": "https://bc.game/game/j-mania-triple-jam-by-ruby-play",
+      "thumb": "https://imgxcut.com/game/image/ed6ea9a8d7.png",
+      "id": "j-mania-triple-jam-by-ruby-play",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Voltage Blitz Rapid",
+      "url": "https://bc.game/game/voltage-blitz-rapid-by-ruby-play",
+      "thumb": "https://imgxcut.com/game/image/3590cdca20.png",
+      "id": "voltage-blitz-rapid-by-ruby-play",
+      "category": "trending-slots"
+    },
+    {
+      "name": "CATLA&#39;S MONEY MACHINE",
+      "url": "https://bc.game/game/catla-39-s-money-machine-by-fa-chai",
+      "thumb": "https://imgxcut.com/game/image/2488f24ca6.png",
+      "id": "catla-39-s-money-machine-by-fa-chai",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Ghostline Express: Hold & Win",
+      "url": "https://bc.game/game/ghostline-express-hold-win-by-penguin-king",
+      "thumb": "https://imgxcut.com/game/image/991e5816c9.png",
+      "id": "ghostline-express-hold-win-by-penguin-king",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Pinata Wins",
+      "url": "https://bc.game/game/pinata-wins-by-pg-soft",
+      "thumb": "https://imgxcut.com/game/image/01b119c877.png",
+      "id": "pinata-wins-by-pg-soft",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sea of Olympus 1000",
+      "url": "https://bc.game/game/sea-of-olympus-1000-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/8ffce6893b.png",
+      "id": "sea-of-olympus-1000-by-croco-gaming",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Museum Wonders",
+      "url": "https://bc.game/game/museum-wonders-by-pg-soft",
+      "thumb": "https://imgxcut.com/game/image/bfb33e6bc8.png",
+      "id": "museum-wonders-by-pg-soft",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Crash",
+      "url": "https://bc.game/game/crash",
+      "thumb": "https://imgxcut.com/game/image/aeed34ec28.png",
+      "id": "crash",
+      "category": "bc-originals"
+    },
+    {
+      "name": "CrashX",
+      "url": "https://bc.game/game/crashx",
+      "thumb": "https://imgxcut.com/game/image/4ed74b3e84.png",
+      "id": "crashx",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Mines",
+      "url": "https://bc.game/game/mines",
+      "thumb": "https://imgxcut.com/game/image/2f23d49d72.png",
+      "id": "mines",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Ander & Meegan",
+      "url": "https://bc.game/game/ander-meegan-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/588b7135ef.png",
+      "id": "ander-meegan-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Classic Dice",
+      "url": "https://bc.game/game/classic-dice",
+      "thumb": "https://imgxcut.com/game/image/48299b352d.png",
+      "id": "classic-dice",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Wheel",
+      "url": "https://bc.game/game/wheel",
+      "thumb": "https://imgxcut.com/game/image/0334b97bc0.png",
+      "id": "wheel",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Limbo",
+      "url": "https://bc.game/game/limbo",
+      "thumb": "https://imgxcut.com/game/image/287ba05406.png",
+      "id": "limbo",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://bc.game/game/plinko",
+      "thumb": "https://imgxcut.com/game/image/398f320175.png",
+      "id": "plinko",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Tower Legend",
+      "url": "https://bc.game/game/tower-legend",
+      "thumb": "https://imgxcut.com/game/image/21de5426ca.png",
+      "id": "tower-legend",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Ganesha Golden Wheel",
+      "url": "https://bc.game/game/ganesha-golden-wheel-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/9668b63430.png",
+      "id": "ganesha-golden-wheel-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Twist",
+      "url": "https://bc.game/game/twist",
+      "thumb": "https://imgxcut.com/game/image/e96aed6cf5.png",
+      "id": "twist",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://bc.game/game/keno",
+      "thumb": "https://imgxcut.com/game/image/abea788fd0.png",
+      "id": "keno",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Hilo",
+      "url": "https://bc.game/game/hilo",
+      "thumb": "https://imgxcut.com/game/image/e5c072e798.png",
+      "id": "hilo",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Knockoin",
+      "url": "https://bc.game/game/knockoin-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/8cabc54c4a.png",
+      "id": "knockoin-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "CoinFlip",
+      "url": "https://bc.game/game/coinflip",
+      "thumb": "https://imgxcut.com/game/image/cd1a10067d.png",
+      "id": "coinflip",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Deadliest Sea",
+      "url": "https://bc.game/game/deadliest-sea-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/89d619aa52.png",
+      "id": "deadliest-sea-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Blackjack Classic",
+      "url": "https://bc.game/game/blackjack-classic",
+      "thumb": "https://imgxcut.com/game/image/f5a9f23894.png",
+      "id": "blackjack-classic",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://bc.game/game/roulette",
+      "thumb": "https://imgxcut.com/game/image/f958ade47f.png",
+      "id": "roulette",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Jade",
+      "url": "https://bc.game/game/jade",
+      "thumb": "https://imgxcut.com/game/image/31833e4e97.png",
+      "id": "jade",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Druid's Fortune",
+      "url": "https://bc.game/game/druid-s-fortune-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/5b5ce96ff2.png",
+      "id": "druid-s-fortune-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Bubble Shooter",
+      "url": "https://bc.game/game/bubble-shooter",
+      "thumb": "https://imgxcut.com/game/image/9a31446205.png",
+      "id": "bubble-shooter",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Cave Of Plunder",
+      "url": "https://bc.game/game/cave",
+      "thumb": "https://imgxcut.com/game/image/56efc8fc01.png",
+      "id": "cave",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Sea of Olympus 1000",
+      "url": "https://bc.game/game/sea-of-olympus-1000-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/8ffce6893b.png",
+      "id": "sea-of-olympus-1000-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Cluck & Crash",
+      "url": "https://bc.game/game/cluck-crash-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/bb3f7c902f.png",
+      "id": "cluck-crash-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Stellar Rush",
+      "url": "https://bc.game/game/stellar-rush",
+      "thumb": "https://imgxcut.com/game/image/03fc2c450d.png",
+      "id": "stellar-rush",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Party Mode",
+      "url": "https://bc.game/game/party-mode-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/cf2bb82090.png",
+      "id": "party-mode-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Rhino Robbery",
+      "url": "https://bc.game/game/rhino-robbery-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/aae3142b33.png",
+      "id": "rhino-robbery-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "BCPoker",
+      "url": "https://bc.game/game/bc-poker",
+      "thumb": "https://imgxcut.com/game/image/902c02a38f.png",
+      "id": "bc-poker",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Oops! All Burger",
+      "url": "https://bc.game/game/oops-all-burger-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/2ac7013a6f.png",
+      "id": "oops-all-burger-by-croco-gaming",
+      "category": "bc-originals"
+    },
+    {
+      "name": "Scatter Things 20K",
+      "url": "https://bc.game/game/scatter-things-20k-by-croco-gaming",
+      "thumb": "https://imgxcut.com/game/image/109c599e11.png",
+      "id": "scatter-things-20k-by-croco-gaming",
+      "category": "bc-originals"
+    }
+  ]
+}
