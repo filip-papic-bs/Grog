@@ -1,0 +1,457 @@
+{
+  "casino": "Thrill",
+  "category": "thrill",
+  "capturedAt": "2026-12-08T20:06:00.828Z",
+  "games": [
+    {
+      "name": "Sleigh Showdown",
+      "url": "https://thrill.com/casino/play/bcssleighshowdown",
+      "id": "bcssleighshowdown",
+      "category": "new-releases"
+    },
+    {
+      "name": "Monopoly Wild Christmas",
+      "url": "https://thrill.com/casino/play/btgmonopolywildchristmas",
+      "id": "btgmonopolywildchristmas",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wasted: Community Service",
+      "url": "https://thrill.com/casino/play/nlcwastedcommunityservice",
+      "id": "nlcwastedcommunityservice",
+      "category": "new-releases"
+    },
+    {
+      "name": "Jingle Finger",
+      "url": "https://thrill.com/casino/play/boxjinglefinger",
+      "id": "boxjinglefinger",
+      "category": "new-releases"
+    },
+    {
+      "name": "God Of Gummy",
+      "url": "https://thrill.com/casino/play/butgodofgummy",
+      "id": "butgodofgummy",
+      "category": "new-releases"
+    },
+    {
+      "name": "Gummy Zap",
+      "url": "https://thrill.com/casino/play/spigummyzap",
+      "id": "spigummyzap",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wild Jester 2",
+      "url": "https://thrill.com/casino/play/infwildjester2",
+      "id": "infwildjester2",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sweet Bonanza Xmas 2500",
+      "url": "https://thrill.com/casino/play/pgpsweetbonanzaxmas2500",
+      "id": "pgpsweetbonanzaxmas2500",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hellmageddon",
+      "url": "https://thrill.com/casino/play/hcwhellmageddon",
+      "id": "hcwhellmageddon",
+      "category": "new-releases"
+    },
+    {
+      "name": "Super Team",
+      "url": "https://thrill.com/casino/play/metsuperteam",
+      "id": "metsuperteam",
+      "category": "new-releases"
+    },
+    {
+      "name": "Thunder Luck",
+      "url": "https://thrill.com/casino/play/endthunderluck",
+      "id": "endthunderluck",
+      "category": "new-releases"
+    },
+    {
+      "name": "Dawn Legion",
+      "url": "https://thrill.com/casino/play/phadawnlegion",
+      "id": "phadawnlegion",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fish Out of Water",
+      "url": "https://thrill.com/casino/play/pocfishoutofwater",
+      "id": "pocfishoutofwater",
+      "category": "new-releases"
+    },
+    {
+      "name": "Don Cheddar",
+      "url": "https://thrill.com/casino/play/uppdoncheddar",
+      "id": "uppdoncheddar",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sloth Machine",
+      "url": "https://thrill.com/casino/play/uppslothmachine",
+      "id": "uppslothmachine",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sugar Party",
+      "url": "https://thrill.com/casino/play/voisugarparty",
+      "id": "voisugarparty",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel of Gods",
+      "url": "https://thrill.com/casino/play/bgmwheelofgods",
+      "id": "bgmwheelofgods",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chubby Dragon: Hold and Win",
+      "url": "https://thrill.com/casino/play/bcschubbydragonholdandwin",
+      "id": "bcschubbydragonholdandwin",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sugar Megarush",
+      "url": "https://thrill.com/casino/play/pgpsugarmegarush",
+      "id": "pgpsugarmegarush",
+      "category": "new-releases"
+    },
+    {
+      "name": "Frozen Treasure",
+      "url": "https://thrill.com/casino/play/kolfrozentreasure",
+      "id": "kolfrozentreasure",
+      "category": "new-releases"
+    },
+    {
+      "name": "Candy Clumps",
+      "url": "https://thrill.com/casino/play/crecandyclumps",
+      "id": "crecandyclumps",
+      "category": "new-releases"
+    },
+    {
+      "name": "Five Stars",
+      "url": "https://thrill.com/casino/play/lklfivestars",
+      "id": "lklfivestars",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fat Streamer",
+      "url": "https://thrill.com/casino/play/butfatstreamer",
+      "id": "butfatstreamer",
+      "category": "new-releases"
+    },
+    {
+      "name": "Guess The Number",
+      "url": "https://thrill.com/casino/play/pgpguessthenumber",
+      "id": "pgpguessthenumber",
+      "category": "new-releases"
+    },
+    {
+      "name": "Kaiju Crashout",
+      "url": "https://thrill.com/casino/play/bcfkaijucrashout",
+      "id": "bcfkaijucrashout",
+      "category": "new-releases"
+    },
+    {
+      "name": "Gothic Wilds",
+      "url": "https://thrill.com/casino/play/bcsgothicwilds",
+      "id": "bcsgothicwilds",
+      "category": "new-releases"
+    },
+    {
+      "name": "Shark Goes Wild",
+      "url": "https://thrill.com/casino/play/bcssharkgoeswild",
+      "id": "bcssharkgoeswild",
+      "category": "new-releases"
+    },
+    {
+      "name": "Better Call Pork",
+      "url": "https://thrill.com/casino/play/frebettercallpork",
+      "id": "frebettercallpork",
+      "category": "new-releases"
+    },
+    {
+      "name": "Orb Odyssey",
+      "url": "https://thrill.com/casino/play/phaorbodyssey",
+      "id": "phaorbodyssey",
+      "category": "new-releases"
+    },
+    {
+      "name": "Legend of Baba Yaga",
+      "url": "https://thrill.com/casino/play/poclegendofbabayaga",
+      "id": "poclegendofbabayaga",
+      "category": "new-releases"
+    },
+    {
+      "name": "Max Win Machine",
+      "url": "https://thrill.com/casino/play/hcwmaxwinmachine",
+      "id": "hcwmaxwinmachine",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Cooked",
+      "url": "https://thrill.com/casino/play/hyhcooked",
+      "id": "hyhcooked",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Killer Night",
+      "url": "https://thrill.com/casino/play/pgpkillernight",
+      "id": "pgpkillernight",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Wasted: Community Service",
+      "url": "https://thrill.com/casino/play/nlcwastedcommunityservice",
+      "id": "nlcwastedcommunityservice",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Le Gift Grabber",
+      "url": "https://thrill.com/casino/play/hcwlegiftgrabber",
+      "id": "hcwlegiftgrabber",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Fire In The Hole 4",
+      "url": "https://thrill.com/casino/play/nlcfireinthehole4",
+      "id": "nlcfireinthehole4",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Hooked",
+      "url": "https://thrill.com/casino/play/vlkhooked",
+      "id": "vlkhooked",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Berserk",
+      "url": "https://thrill.com/casino/play/papberserk",
+      "id": "papberserk",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Mega Jail",
+      "url": "https://thrill.com/casino/play/boxmegajail",
+      "id": "boxmegajail",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Dragon Lord",
+      "url": "https://thrill.com/casino/play/terdragonlord",
+      "id": "terdragonlord",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Monster Mash",
+      "url": "https://thrill.com/casino/play/pocmonstermash",
+      "id": "pocmonstermash",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Beast Boyz",
+      "url": "https://thrill.com/casino/play/knsbeastboyz",
+      "id": "knsbeastboyz",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Buried By Night",
+      "url": "https://thrill.com/casino/play/hcwburiedbynight",
+      "id": "hcwburiedbynight",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sieged",
+      "url": "https://thrill.com/casino/play/metsieged",
+      "id": "metsieged",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Bark Boss Bonanza",
+      "url": "https://thrill.com/casino/play/bcsbarkbossbonanza",
+      "id": "bcsbarkbossbonanza",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Racing Snail",
+      "url": "https://thrill.com/casino/play/butracingsnail",
+      "id": "butracingsnail",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Marlin Masters: Frozen Frenzy",
+      "url": "https://thrill.com/casino/play/hcwmarlinmastersfrozenfrenzy",
+      "id": "hcwmarlinmastersfrozenfrenzy",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Final Impact",
+      "url": "https://thrill.com/casino/play/bdefinalimpact",
+      "id": "bdefinalimpact",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Clown Cove",
+      "url": "https://thrill.com/casino/play/metclowncove",
+      "id": "metclowncove",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Cursed Mummy",
+      "url": "https://thrill.com/casino/play/elecursedmummy",
+      "id": "elecursedmummy",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Sweet Loot",
+      "url": "https://thrill.com/casino/play/pgpsweetloot",
+      "id": "pgpsweetloot",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Le Clubber",
+      "url": "https://thrill.com/casino/play/hcwleclubber",
+      "id": "hcwleclubber",
+      "category": "trending-slots"
+    },
+    {
+      "name": "The Library Overdue",
+      "url": "https://thrill.com/casino/play/ktsthelibraryoverdue",
+      "id": "ktsthelibraryoverdue",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Hades Harvest",
+      "url": "https://thrill.com/casino/play/bcshadesharvest",
+      "id": "bcshadesharvest",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Big Bass Vegas 1000",
+      "url": "https://thrill.com/casino/play/pgpbigbassvegas1000",
+      "id": "pgpbigbassvegas1000",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Minotaur ReBurn",
+      "url": "https://thrill.com/casino/play/endminotaurreburn",
+      "id": "endminotaurreburn",
+      "category": "trending-slots"
+    },
+    {
+      "name": "The Luxe",
+      "url": "https://thrill.com/casino/play/hcwtheluxe",
+      "id": "hcwtheluxe",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Hell Hot 1000",
+      "url": "https://thrill.com/casino/play/endhellhot1000",
+      "id": "endhellhot1000",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Drac's Stacks",
+      "url": "https://thrill.com/casino/play/msvdracsstacks",
+      "id": "msvdracsstacks",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Dead Man's Broadside",
+      "url": "https://thrill.com/casino/play/bcsdeadmansbroadside",
+      "id": "bcsdeadmansbroadside",
+      "category": "trending-slots"
+    },
+    {
+      "name": "Glass Bridge",
+      "url": "https://thrill.com/casino/play/thrill-glass-bridge",
+      "id": "thrill-glass-bridge",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Dice",
+      "url": "https://thrill.com/casino/play/thrill-dice",
+      "id": "thrill-dice",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Limbo",
+      "url": "https://thrill.com/casino/play/thrill-limbo",
+      "id": "thrill-limbo",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Mines",
+      "url": "https://thrill.com/casino/play/thrill-mines",
+      "id": "thrill-mines",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://thrill.com/casino/play/thrill-keno",
+      "id": "thrill-keno",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Crash Witching Heights",
+      "url": "https://thrill.com/casino/play/thrill-crash-witching-heights",
+      "id": "thrill-crash-witching-heights",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://thrill.com/casino/play/thrill-blackjack",
+      "id": "thrill-blackjack",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://thrill.com/casino/play/thrill-plinko",
+      "id": "thrill-plinko",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Moles",
+      "url": "https://thrill.com/casino/play/thrill-moles",
+      "id": "thrill-moles",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Crash",
+      "url": "https://thrill.com/casino/play/thrill-crash",
+      "id": "thrill-crash",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "HiLo",
+      "url": "https://thrill.com/casino/play/thrill-hilo",
+      "id": "thrill-hilo",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "CoinFlip",
+      "url": "https://thrill.com/casino/play/thrill-coinflip",
+      "id": "thrill-coinflip",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://thrill.com/casino/play/thrill-roulette",
+      "id": "thrill-roulette",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Baccarat",
+      "url": "https://thrill.com/casino/play/thrill-baccarat",
+      "id": "thrill-baccarat",
+      "category": "thrill-originals"
+    },
+    {
+      "name": "Slide",
+      "url": "https://thrill.com/casino/play/thrill-slide",
+      "id": "thrill-slide",
+      "category": "thrill-originals"
+    }
+  ]
+}

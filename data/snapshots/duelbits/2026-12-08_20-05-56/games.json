@@ -1,0 +1,673 @@
+{
+  "casino": "Duelbits",
+  "category": "duelbits",
+  "capturedAt": "2026-12-08T20:05:56.765Z",
+  "games": [
+    {
+      "name": "Le Santa Hold & Win",
+      "url": "https://duelbits.com/casino/hacksaw-le-santa-hold-win",
+      "id": "hacksaw-le-santa-hold-win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Mad Santa Triple Christmas",
+      "url": "https://duelbits.com/casino/bgmng-mad-santa-triple-christmas",
+      "id": "bgmng-mad-santa-triple-christmas",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fruit Burst",
+      "url": "https://duelbits.com/casino/tadagaming-fruit-burst",
+      "id": "tadagaming-fruit-burst",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Bass Cluster Catch",
+      "url": "https://duelbits.com/casino/pragmatic-play-big-bass-cluster-catch",
+      "id": "pragmatic-play-big-bass-cluster-catch",
+      "category": "new-releases"
+    },
+    {
+      "name": "Loaded Sack",
+      "url": "https://duelbits.com/casino/wickedgames-loaded-sack",
+      "id": "wickedgames-loaded-sack",
+      "category": "new-releases"
+    },
+    {
+      "name": "Krampus Does Xmas",
+      "url": "https://duelbits.com/casino/wickedgames-krampus-does-xmas",
+      "id": "wickedgames-krampus-does-xmas",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Black Cock",
+      "url": "https://duelbits.com/casino/wickedgames-big-black-cock",
+      "id": "wickedgames-big-black-cock",
+      "category": "new-releases"
+    },
+    {
+      "name": "War Whores",
+      "url": "https://duelbits.com/casino/wickedgames-war-whores",
+      "id": "wickedgames-war-whores",
+      "category": "new-releases"
+    },
+    {
+      "name": "Transformers",
+      "url": "https://duelbits.com/casino/wickedgames-transformers",
+      "id": "wickedgames-transformers",
+      "category": "new-releases"
+    },
+    {
+      "name": "Synchro",
+      "url": "https://duelbits.com/casino/wickedgames-synchro",
+      "id": "wickedgames-synchro",
+      "category": "new-releases"
+    },
+    {
+      "name": "Overdose",
+      "url": "https://duelbits.com/casino/wickedgames-overdose",
+      "id": "wickedgames-overdose",
+      "category": "new-releases"
+    },
+    {
+      "name": "Nitro100",
+      "url": "https://duelbits.com/casino/wickedgames-nitro100",
+      "id": "wickedgames-nitro100",
+      "category": "new-releases"
+    },
+    {
+      "name": "Last Call",
+      "url": "https://duelbits.com/casino/wickedgames-last-call",
+      "id": "wickedgames-last-call",
+      "category": "new-releases"
+    },
+    {
+      "name": "Jack",
+      "url": "https://duelbits.com/casino/wickedgames-jack",
+      "id": "wickedgames-jack",
+      "category": "new-releases"
+    },
+    {
+      "name": "Ivy",
+      "url": "https://duelbits.com/casino/wickedgames-ivy",
+      "id": "wickedgames-ivy",
+      "category": "new-releases"
+    },
+    {
+      "name": "Holly",
+      "url": "https://duelbits.com/casino/wickedgames-holly",
+      "id": "wickedgames-holly",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hamsterdam",
+      "url": "https://duelbits.com/casino/wickedgames-hamsterdam",
+      "id": "wickedgames-hamsterdam",
+      "category": "new-releases"
+    },
+    {
+      "name": "Fawkes",
+      "url": "https://duelbits.com/casino/wickedgames-fawkes",
+      "id": "wickedgames-fawkes",
+      "category": "new-releases"
+    },
+    {
+      "name": "Eye of Gods",
+      "url": "https://duelbits.com/casino/wickedgames-eye-of-gods",
+      "id": "wickedgames-eye-of-gods",
+      "category": "new-releases"
+    },
+    {
+      "name": "Enriched",
+      "url": "https://duelbits.com/casino/wickedgames-enriched",
+      "id": "wickedgames-enriched",
+      "category": "new-releases"
+    },
+    {
+      "name": "Don't Die",
+      "url": "https://duelbits.com/casino/wickedgames-dont-die",
+      "id": "wickedgames-dont-die",
+      "category": "new-releases"
+    },
+    {
+      "name": "Diner Dogs",
+      "url": "https://duelbits.com/casino/wickedgames-diner-dogs",
+      "id": "wickedgames-diner-dogs",
+      "category": "new-releases"
+    },
+    {
+      "name": "Cupid's Crush",
+      "url": "https://duelbits.com/casino/wickedgames-cupids-crush",
+      "id": "wickedgames-cupids-crush",
+      "category": "new-releases"
+    },
+    {
+      "name": "Cred",
+      "url": "https://duelbits.com/casino/wickedgames-cred",
+      "id": "wickedgames-cred",
+      "category": "new-releases"
+    },
+    {
+      "name": "Book of Arabia",
+      "url": "https://duelbits.com/casino/wickedgames-book-of-arabia",
+      "id": "wickedgames-book-of-arabia",
+      "category": "new-releases"
+    },
+    {
+      "name": "Blazin' Quinn",
+      "url": "https://duelbits.com/casino/wickedgames-blazin-quinn",
+      "id": "wickedgames-blazin-quinn",
+      "category": "new-releases"
+    },
+    {
+      "name": "Astro",
+      "url": "https://duelbits.com/casino/wickedgames-astro",
+      "id": "wickedgames-astro",
+      "category": "new-releases"
+    },
+    {
+      "name": "Jingle Finger",
+      "url": "https://duelbits.com/casino/shadylady-jingle-finger",
+      "id": "shadylady-jingle-finger",
+      "category": "new-releases"
+    },
+    {
+      "name": "Ghostfather Origins",
+      "url": "https://duelbits.com/casino/peterandsons-ghostfather-origins",
+      "id": "peterandsons-ghostfather-origins",
+      "category": "new-releases"
+    },
+    {
+      "name": "Crown Coins 2",
+      "url": "https://duelbits.com/casino/endorphina-crown-coins-2",
+      "id": "endorphina-crown-coins-2",
+      "category": "new-releases"
+    },
+    {
+      "name": "Thunder Luck",
+      "url": "https://duelbits.com/casino/endorphina-thunder-luck",
+      "id": "endorphina-thunder-luck",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chill 'n Burn: Hold n' Win",
+      "url": "https://duelbits.com/casino/playnetic-chill-n-burn-hold-n-win",
+      "id": "playnetic-chill-n-burn-hold-n-win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Diamonds 4 The Season",
+      "url": "https://duelbits.com/casino/push-gaming-diamonds-4-the-season",
+      "id": "push-gaming-diamonds-4-the-season",
+      "category": "new-releases"
+    },
+    {
+      "name": "Santa's Rage",
+      "url": "https://duelbits.com/casino/red-tiger-santas-rage",
+      "id": "red-tiger-santas-rage",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bonanza Billion Merge Up+ X-mas",
+      "url": "https://duelbits.com/casino/bgmng-bonanza-billion-merge-up-xmas",
+      "id": "bgmng-bonanza-billion-merge-up-xmas",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel of Gods",
+      "url": "https://duelbits.com/casino/bgmng-wheel-of-gods",
+      "id": "bgmng-wheel-of-gods",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chihuahuas VS Goblins",
+      "url": "https://duelbits.com/casino/zerplaaygames-chihuahuas-vs-goblins",
+      "id": "zerplaaygames-chihuahuas-vs-goblins",
+      "category": "new-releases"
+    },
+    {
+      "name": "Monopoly Wild Christmas",
+      "url": "https://duelbits.com/casino/big-time-gaming-monopoly-wild-christmas",
+      "id": "big-time-gaming-monopoly-wild-christmas",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Christmas Nuggets",
+      "url": "https://duelbits.com/casino/popiplay-3-christmas-nuggets",
+      "id": "popiplay-3-christmas-nuggets",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sweet Bonanza Xmas 2500",
+      "url": "https://duelbits.com/casino/pragmatic-play-sweet-bonanza-xmas-2500",
+      "id": "pragmatic-play-sweet-bonanza-xmas-2500",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sweet Heist",
+      "url": "https://duelbits.com/casino/delulu-sweet-heist",
+      "id": "delulu-sweet-heist",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hellmageddon",
+      "url": "https://duelbits.com/casino/hacksaw-hellmageddon",
+      "id": "hacksaw-hellmageddon",
+      "category": "new-releases"
+    },
+    {
+      "name": "Arctic Boost: Coin Collect",
+      "url": "https://duelbits.com/casino/clawbuster-arctic-boost-coin-collect",
+      "id": "clawbuster-arctic-boost-coin-collect",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chill the Reel",
+      "url": "https://duelbits.com/casino/playnetic-chill-the-reel",
+      "id": "playnetic-chill-the-reel",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Pots of the Sultan",
+      "url": "https://duelbits.com/casino/bsg-3-pots-of-the-sultan",
+      "id": "bsg-3-pots-of-the-sultan",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chicken",
+      "url": "https://duelbits.com/casino/duelbits/chicken",
+      "id": "duelbits/chicken",
+      "category": "new-releases"
+    },
+    {
+      "name": "Joker Frosty Coins",
+      "url": "https://duelbits.com/casino/gamebeat-joker-frosty-coins",
+      "id": "gamebeat-joker-frosty-coins",
+      "category": "new-releases"
+    },
+    {
+      "name": "Guess the Number",
+      "url": "https://duelbits.com/casino/pragmatic-play-live-guess-the-number",
+      "id": "pragmatic-play-live-guess-the-number",
+      "category": "new-releases"
+    },
+    {
+      "name": "Starlight Princess Pop",
+      "url": "https://duelbits.com/casino/pragmaticplaypop-starlight-princess-pop",
+      "id": "pragmaticplaypop-starlight-princess-pop",
+      "category": "new-releases"
+    },
+    {
+      "name": "Huff N’ Puff CollectR 2",
+      "url": "https://duelbits.com/casino/elk-huff-n-puff-collectr-2",
+      "id": "elk-huff-n-puff-collectr-2",
+      "category": "new-releases"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://duelbits.com/casino/duelbits/blackjack",
+      "id": "duelbits/blackjack",
+      "category": "popular"
+    },
+    {
+      "name": "Keno",
+      "url": "https://duelbits.com/casino/duelbits/keno",
+      "id": "duelbits/keno",
+      "category": "popular"
+    },
+    {
+      "name": "Dice",
+      "url": "https://duelbits.com/casino/duelbits/dice",
+      "id": "duelbits/dice",
+      "category": "popular"
+    },
+    {
+      "name": "Mines",
+      "url": "https://duelbits.com/casino/duelbits/mines",
+      "id": "duelbits/mines",
+      "category": "popular"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://duelbits.com/casino/duelbits/plinko",
+      "id": "duelbits/plinko",
+      "category": "popular"
+    },
+    {
+      "name": "Wanted Dead or a Wild",
+      "url": "https://duelbits.com/casino/hacksaw-wanted-dead-or-a-wild",
+      "id": "hacksaw-wanted-dead-or-a-wild",
+      "category": "popular"
+    },
+    {
+      "name": "Crazy Time",
+      "url": "https://duelbits.com/casino/evolution-crazy-time",
+      "id": "evolution-crazy-time",
+      "category": "popular"
+    },
+    {
+      "name": "Duelbits Blackjack",
+      "url": "https://duelbits.com/casino/evolution-duelbits-blackjack",
+      "id": "evolution-duelbits-blackjack",
+      "category": "popular"
+    },
+    {
+      "name": "Crash",
+      "url": "https://duelbits.com/casino/duelbits/crash",
+      "id": "duelbits/crash",
+      "category": "popular"
+    },
+    {
+      "name": "Duelbits Blackjack 4",
+      "url": "https://duelbits.com/casino/evolution-duelbits-blackjack-4",
+      "id": "evolution-duelbits-blackjack-4",
+      "category": "popular"
+    },
+    {
+      "name": "Duelbits Blackjack 2",
+      "url": "https://duelbits.com/casino/evolution-duelbits-blackjack-2",
+      "id": "evolution-duelbits-blackjack-2",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Bonanza 1000",
+      "url": "https://duelbits.com/casino/pragmatic-play-sweet-bonanza-1000",
+      "id": "pragmatic-play-sweet-bonanza-1000",
+      "category": "popular"
+    },
+    {
+      "name": "Sugar Rush 1000",
+      "url": "https://duelbits.com/casino/pragmatic-play-sugar-rush-1000",
+      "id": "pragmatic-play-sugar-rush-1000",
+      "category": "popular"
+    },
+    {
+      "name": "Gates of Olympus 1000",
+      "url": "https://duelbits.com/casino/pragmatic-play-gates-of-olympus-1000",
+      "id": "pragmatic-play-gates-of-olympus-1000",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Bonanza",
+      "url": "https://duelbits.com/casino/pragmatic-play-sweet-bonanza",
+      "id": "pragmatic-play-sweet-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Jingle Balls",
+      "url": "https://duelbits.com/casino/nolimit-city-jingle-balls",
+      "id": "nolimit-city-jingle-balls",
+      "category": "popular"
+    },
+    {
+      "name": "Fruit Party",
+      "url": "https://duelbits.com/casino/pragmatic-play-fruit-party",
+      "id": "pragmatic-play-fruit-party",
+      "category": "popular"
+    },
+    {
+      "name": "Duelbits Blackjack 3",
+      "url": "https://duelbits.com/casino/evolution-duelbits-blackjack-3",
+      "id": "evolution-duelbits-blackjack-3",
+      "category": "popular"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://duelbits.com/casino/evolution-roulette",
+      "id": "evolution-roulette",
+      "category": "popular"
+    },
+    {
+      "name": "Le Bandit",
+      "url": "https://duelbits.com/casino/hacksaw-le-bandit",
+      "id": "hacksaw-le-bandit",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Bonanza 2500",
+      "url": "https://duelbits.com/casino/pragmatic-play-sweet-bonanza-2500",
+      "id": "pragmatic-play-sweet-bonanza-2500",
+      "category": "popular"
+    },
+    {
+      "name": "Madame Destiny Megaways",
+      "url": "https://duelbits.com/casino/pragmatic-play-madame-destiny-megaways",
+      "id": "pragmatic-play-madame-destiny-megaways",
+      "category": "popular"
+    },
+    {
+      "name": "Duck Hunters 2",
+      "url": "https://duelbits.com/casino/nolimit-city-duck-hunters-2",
+      "id": "nolimit-city-duck-hunters-2",
+      "category": "popular"
+    },
+    {
+      "name": "Gates of Olympus Super Scatter",
+      "url": "https://duelbits.com/casino/pragmatic-play-gates-of-olympus-super-scatter",
+      "id": "pragmatic-play-gates-of-olympus-super-scatter",
+      "category": "popular"
+    },
+    {
+      "name": "Gates of Olympus",
+      "url": "https://duelbits.com/casino/pragmatic-play-gates-of-olympus",
+      "id": "pragmatic-play-gates-of-olympus",
+      "category": "popular"
+    },
+    {
+      "name": "Lightning Roulette",
+      "url": "https://duelbits.com/casino/evolution-lightning-roulette",
+      "id": "evolution-lightning-roulette",
+      "category": "popular"
+    },
+    {
+      "name": "Bad Santa",
+      "url": "https://duelbits.com/casino/peterandsons-bad-santa",
+      "id": "peterandsons-bad-santa",
+      "category": "popular"
+    },
+    {
+      "name": "Big Bass Splash",
+      "url": "https://duelbits.com/casino/pragmatic-play-big-bass-splash",
+      "id": "pragmatic-play-big-bass-splash",
+      "category": "popular"
+    },
+    {
+      "name": "Duelbits First Person Blackjack",
+      "url": "https://duelbits.com/casino/evolution-duelbits-first-person-blackjack",
+      "id": "evolution-duelbits-first-person-blackjack",
+      "category": "popular"
+    },
+    {
+      "name": "Santa's Xmas Rush",
+      "url": "https://duelbits.com/casino/pragmatic-play-santas-xmas-rush",
+      "id": "pragmatic-play-santas-xmas-rush",
+      "category": "popular"
+    },
+    {
+      "name": "Duck Hunters",
+      "url": "https://duelbits.com/casino/nolimit-city-duck-hunters",
+      "id": "nolimit-city-duck-hunters",
+      "category": "popular"
+    },
+    {
+      "name": "Big Bass Xmas Xtreme",
+      "url": "https://duelbits.com/casino/pragmatic-play-big-bass-xmas-xtreme",
+      "id": "pragmatic-play-big-bass-xmas-xtreme",
+      "category": "popular"
+    },
+    {
+      "name": "Big Bass Blast",
+      "url": "https://duelbits.com/casino/pragmatic-play-big-bass-blast",
+      "id": "pragmatic-play-big-bass-blast",
+      "category": "popular"
+    },
+    {
+      "name": "Big Bass Bonanza",
+      "url": "https://duelbits.com/casino/pragmatic-play-big-bass-bonanza",
+      "id": "pragmatic-play-big-bass-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Bigger Bass Bonanza",
+      "url": "https://duelbits.com/casino/pragmatic-play-bigger-bass-bonanza",
+      "id": "pragmatic-play-bigger-bass-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Bonanza Xmas",
+      "url": "https://duelbits.com/casino/pragmatic-play-sweet-bonanza-xmas",
+      "id": "pragmatic-play-sweet-bonanza-xmas",
+      "category": "popular"
+    },
+    {
+      "name": "Better Barn House Bonanza",
+      "url": "https://duelbits.com/casino/pragmatic-play-better-barn-house-bonanza",
+      "id": "pragmatic-play-better-barn-house-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Gates of Olympus Xmas 1000",
+      "url": "https://duelbits.com/casino/pragmatic-play-gates-of-olympus-xmas-1000",
+      "id": "pragmatic-play-gates-of-olympus-xmas-1000",
+      "category": "popular"
+    },
+    {
+      "name": "Speed Baccarat 1",
+      "url": "https://duelbits.com/casino/pragmatic-play-live-speed-baccarat-1",
+      "id": "pragmatic-play-live-speed-baccarat-1",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Rush Bonanza",
+      "url": "https://duelbits.com/casino/pragmatic-play-sweet-rush-bonanza",
+      "id": "pragmatic-play-sweet-rush-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Xmas Drop",
+      "url": "https://duelbits.com/casino/hacksaw-xmas-drop",
+      "id": "hacksaw-xmas-drop",
+      "category": "popular"
+    },
+    {
+      "name": "Sugar Rush Super Scatter",
+      "url": "https://duelbits.com/casino/pragmatic-play-sugar-rush-super-scatter",
+      "id": "pragmatic-play-sugar-rush-super-scatter",
+      "category": "popular"
+    },
+    {
+      "name": "Immersive Roulette",
+      "url": "https://duelbits.com/casino/evolution-immersive-roulette",
+      "id": "evolution-immersive-roulette",
+      "category": "popular"
+    },
+    {
+      "name": "Gems Bonanza",
+      "url": "https://duelbits.com/casino/pragmatic-play-gems-bonanza",
+      "id": "pragmatic-play-gems-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Craps",
+      "url": "https://duelbits.com/casino/evolution-craps",
+      "id": "evolution-craps",
+      "category": "popular"
+    },
+    {
+      "name": "Floating Dragon Hold&Spin",
+      "url": "https://duelbits.com/casino/pragmatic-play-floating-dragon-holdspin",
+      "id": "pragmatic-play-floating-dragon-holdspin",
+      "category": "popular"
+    },
+    {
+      "name": "Ice Fishing",
+      "url": "https://duelbits.com/casino/evolution-ice-fishing",
+      "id": "evolution-ice-fishing",
+      "category": "popular"
+    },
+    {
+      "name": "Le Fisherman",
+      "url": "https://duelbits.com/casino/hacksaw-le-fisherman",
+      "id": "hacksaw-le-fisherman",
+      "category": "popular"
+    },
+    {
+      "name": "Starlight Princess 1000",
+      "url": "https://duelbits.com/casino/pragmatic-play-starlight-princess-1000",
+      "id": "pragmatic-play-starlight-princess-1000",
+      "category": "popular"
+    },
+    {
+      "name": "MONOPOLY Live",
+      "url": "https://duelbits.com/casino/evolution-monopoly-live",
+      "id": "evolution-monopoly-live",
+      "category": "popular"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://duelbits.com/casino/duelbits/blackjack",
+      "id": "duelbits/blackjack",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://duelbits.com/casino/duelbits/keno",
+      "id": "duelbits/keno",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Dice",
+      "url": "https://duelbits.com/casino/duelbits/dice",
+      "id": "duelbits/dice",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Mines",
+      "url": "https://duelbits.com/casino/duelbits/mines",
+      "id": "duelbits/mines",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://duelbits.com/casino/duelbits/plinko",
+      "id": "duelbits/plinko",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Crash",
+      "url": "https://duelbits.com/casino/duelbits/crash",
+      "id": "duelbits/crash",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Dice Duels",
+      "url": "https://duelbits.com/casino/duelbits/duel",
+      "id": "duelbits/duel",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Duel Poker",
+      "url": "https://duelbits.com/casino/duelbits/duelpoker",
+      "id": "duelbits/duelpoker",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Hilo",
+      "url": "https://duelbits.com/casino/duelbits/hilo",
+      "id": "duelbits/hilo",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Instant Lottery",
+      "url": "https://duelbits.com/casino/duelbits/lottery",
+      "id": "duelbits/lottery",
+      "category": "duelbits-originals"
+    },
+    {
+      "name": "Moonshot",
+      "url": "https://duelbits.com/casino/duelbits/moonshot",
+      "id": "duelbits/moonshot",
+      "category": "duelbits-originals"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "casino": "Roobet",
+  "category": "roobet",
+  "capturedAt": "2026-12-08T20:05:58.439Z",
+  "games": [
+    {
+      "name": "Hydra's Lair",
+      "url": "https://roobet.com/casino/game/mascot-gaming-hydra-s-lair",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/mascot:hydras_lair-d9Ax3yutO.jpeg",
+      "id": "mascot-gaming-hydra-s-lair",
+      "category": "new-releases"
+    },
+    {
+      "name": "Yeti Shot",
+      "url": "https://roobet.com/casino/game/knock-out-labs-yeti-shot",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:yeti-shot-jyeiwdZO7.jpeg",
+      "id": "knock-out-labs-yeti-shot",
+      "category": "new-releases"
+    },
+    {
+      "name": "Crusty Jugglers 2",
+      "url": "https://roobet.com/casino/game/lunch-money-crustly-jugglers-2",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:crusty-jugglers-2-nQw1F0mef.jpeg",
+      "id": "lunch-money-crustly-jugglers-2",
+      "category": "new-releases"
+    },
+    {
+      "name": "Kingfisher Ragnaregg Hack and Stack",
+      "url": "https://roobet.com/casino/game/games-global-kingfisher-ragnaregg-hack-and-stack",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hub88:mgg_kingfisherragnaregghackandstack-85wKKPo7u.jpeg",
+      "id": "games-global-kingfisher-ragnaregg-hack-and-stack",
+      "category": "new-releases"
+    },
+    {
+      "name": "Christmas Riches 2 Power Combo",
+      "url": "https://roobet.com/casino/game/games-global-christmas-riches-2-power-combo",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hub88:mgg_christmasriches2powercombo-oYc1HEZQN.jpeg",
+      "id": "games-global-christmas-riches-2-power-combo",
+      "category": "new-releases"
+    },
+    {
+      "name": "Amazing Builder Nutcracker",
+      "url": "https://roobet.com/casino/game/games-global-amazing-builder-nutcracker",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hub88:mgg_amazingbuildernutcracker-N5uNOfClx.jpeg",
+      "id": "games-global-amazing-builder-nutcracker",
+      "category": "new-releases"
+    },
+    {
+      "name": "King Pots Lots Panda",
+      "url": "https://roobet.com/casino/game/games-global-king-pots-lots-panda",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hub88:mgg_kingpotslotspanda-R2kALH0u_.jpeg",
+      "id": "games-global-king-pots-lots-panda",
+      "category": "new-releases"
+    },
+    {
+      "name": "Le Santa Hold & Win",
+      "url": "https://roobet.com/casino/game/hacksaw-gaming-le-santa-hold-and-win",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hacksaw:2961-hZGUthFpT.jpeg",
+      "id": "hacksaw-gaming-le-santa-hold-and-win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Mad Santa Triple Christmas",
+      "url": "https://roobet.com/casino/game/bgaming-mad-santa-triple-christmas",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/softswiss:MadSantaTripleChristmas-MtG_Y1Luq.jpeg",
+      "id": "bgaming-mad-santa-triple-christmas",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bone to Rock",
+      "url": "https://roobet.com/casino/game/backseat-gaming-bone-to-rock",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hub88:bckg_bonetorock-muWnHfe3d.jpeg",
+      "id": "backseat-gaming-bone-to-rock",
+      "category": "new-releases"
+    },
+    {
+      "name": "Ho Ho Holy Wilds",
+      "url": "https://roobet.com/casino/game/degen-studios-ho-ho-holy-wilds",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:ho-ho-holy-wilds-ag7rxijYJ.jpeg",
+      "id": "degen-studios-ho-ho-holy-wilds",
+      "category": "new-releases"
+    },
+    {
+      "name": "Submission",
+      "url": "https://roobet.com/casino/game/donut-gaming-submission",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:submission-o4Ni_j8iC.jpeg",
+      "id": "donut-gaming-submission",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Bonsai Trees",
+      "url": "https://roobet.com/casino/game/spinomenal-3-bonsai-trees",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/spnmnl:3BonsaiTrees-LGKv4EH26.jpeg",
+      "id": "spinomenal-3-bonsai-trees",
+      "category": "new-releases"
+    },
+    {
+      "name": "ReflAction World",
+      "url": "https://roobet.com/casino/game/trusty-gaming-reflaction-world",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hacksaw:2100-f9a1ycpLy.jpeg",
+      "id": "trusty-gaming-reflaction-world",
+      "category": "new-releases"
+    },
+    {
+      "name": "No Good Nick",
+      "url": "https://roobet.com/casino/game/bad-decision-gaming-no-good-nick",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:no-good-nick-a12OPyu14.jpeg",
+      "id": "bad-decision-gaming-no-good-nick",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hoist Yer Booty",
+      "url": "https://roobet.com/casino/game/rogue-hoist-yer-booty",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/hub88:rog_hoistyerbooty-TjNtGTJ4j.jpeg",
+      "id": "rogue-hoist-yer-booty",
+      "category": "new-releases"
+    },
+    {
+      "name": "Cap'n Jack's Treasures",
+      "url": "https://roobet.com/casino/game/reckless-capn-jacks-treasures",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:capn-jacks-treasures-pr8U51uHt.png",
+      "id": "reckless-capn-jacks-treasures",
+      "category": "new-releases"
+    },
+    {
+      "name": "Big Bass Cluster Catch",
+      "url": "https://roobet.com/casino/game/pragmatic-play-big-bass-cluster-catch",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/pragmatic:vs10bbcluster-ZbMEqx4yH.jpeg",
+      "id": "pragmatic-play-big-bass-cluster-catch",
+      "category": "new-releases"
+    },
+    {
+      "name": "Snowballin",
+      "url": "https://roobet.com/casino/game/happy-pills-snowballin",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:snowballin-REAuBjV4I.png",
+      "id": "happy-pills-snowballin",
+      "category": "new-releases"
+    },
+    {
+      "name": "Rainbow Wilds",
+      "url": "https://roobet.com/casino/game/black-coffee-studios-rainbow-wilds",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/engine:rainbow-wilds-wIkXQYumK.jpeg",
+      "id": "black-coffee-studios-rainbow-wilds",
+      "category": "new-releases"
+    },
+    {
+      "name": "Keno",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:keno-tMy7cCTHC.jpeg",
+      "category": "popular"
+    },
+    {
+      "name": "Striker",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:highstriker-6DKo88B6u.jpeg",
+      "category": "popular"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:blackjack-TfTb3tojO.jpeg",
+      "category": "popular"
+    },
+    {
+      "name": "Dice",
+      "url": "https://roobet.com/casino/game/roobet-dice",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:dice-jmSK2qa8w.jpeg",
+      "id": "roobet-dice",
+      "category": "popular"
+    },
+    {
+      "name": "Mission Uncrossable",
+      "url": "https://roobet.com/casino/game/roobet-mission-uncrossable",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:linearmines-5jej2hLly.jpeg",
+      "id": "roobet-mission-uncrossable",
+      "category": "popular"
+    },
+    {
+      "name": "Tiki 21 Blackjack",
+      "url": "https://roobet.com/casino/game/lucky-pengwin-tiki-21",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/luckypengwin:tiki21-PzkRFqCJK.jpeg",
+      "id": "lucky-pengwin-tiki-21",
+      "category": "popular"
+    },
+    {
+      "name": "Mines",
+      "url": "https://roobet.com/casino/game/roobet-mines",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:mines-5tVyuS2-l.jpeg",
+      "id": "roobet-mines",
+      "category": "popular"
+    },
+    {
+      "name": "Coinflip",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:coinflip2-RZtHyfFSP.png",
+      "category": "popular"
+    },
+    {
+      "name": "Crash",
+      "url": "https://roobet.com/casino/game/roobet-crash",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:crash-C4jtpyRc9.jpeg",
+      "id": "roobet-crash",
+      "category": "popular"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://roobet.com/casino/game/roobet-plinko",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:Plinko-RC2bdK0aj.jpeg",
+      "id": "roobet-plinko",
+      "category": "popular"
+    },
+    {
+      "name": "Limbo",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:limbo-htQ7OJaOm.png",
+      "category": "popular"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://roobet.com/casino/game/roobet-roulette",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:roulette-5ST9NhaBU.jpeg",
+      "id": "roobet-roulette",
+      "category": "popular"
+    },
+    {
+      "name": "Hilo",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:hilo-BldSCo2lS.jpeg",
+      "category": "popular"
+    },
+    {
+      "name": "Towers",
+      "url": "https://roobet.com/casino/game/roobet-towers",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:towers-io2KZwO6X.jpeg",
+      "id": "roobet-towers",
+      "category": "popular"
+    },
+    {
+      "name": "Slide",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:slide-ubGsHLcVa.jpeg",
+      "category": "popular"
+    },
+    {
+      "name": "Wheel",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:wheel-HaJ9aT2v-.jpeg",
+      "category": "popular"
+    },
+    {
+      "name": "Blackjack Lobby",
+      "url": "https://roobet.com/casino/game/pragmatic-play-blackjack-lobby",
+      "thumb": "https://roobet-dev-public-images-prod.s3.eu-central-1.amazonaws.com/game-thumbs/pragmatic_103.jpg",
+      "id": "pragmatic-play-blackjack-lobby",
+      "category": "popular"
+    },
+    {
+      "name": "Baccarat Lobby",
+      "url": "https://roobet.com/casino/game/pragmatic-play-baccarat-lobby",
+      "thumb": "https://roobet-dev-public-images-prod.s3.eu-central-1.amazonaws.com/game-thumbs/pragmatic_104.jpg",
+      "id": "pragmatic-play-baccarat-lobby",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Bonanza",
+      "url": "https://roobet.com/casino/game/sweet-bonanza",
+      "thumb": "https://roobet-dev-public-images-prod.s3.eu-central-1.amazonaws.com/game-thumbs/pragmatic_vs20fruitsw.jpg",
+      "id": "sweet-bonanza",
+      "category": "popular"
+    },
+    {
+      "name": "Sweet Bonanza 1000",
+      "url": "https://roobet.com/casino/game/pragmatic-play-sweet-bonanza-1000",
+      "thumb": "https://roobet-dev-public-images-prod.s3.eu-central-1.amazonaws.com/game-thumbs/pragmatic_vs20fruitswx.jpg",
+      "id": "pragmatic-play-sweet-bonanza-1000",
+      "category": "popular"
+    },
+    {
+      "name": "Plinko",
+      "url": "https://roobet.com/casino/game/roobet-plinko",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:Plinko-RC2bdK0aj.jpeg",
+      "id": "roobet-plinko",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Towers",
+      "url": "https://roobet.com/casino/game/roobet-towers",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:towers-io2KZwO6X.jpeg",
+      "id": "roobet-towers",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Dice",
+      "url": "https://roobet.com/casino/game/roobet-dice",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:dice-jmSK2qa8w.jpeg",
+      "id": "roobet-dice",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Roulette",
+      "url": "https://roobet.com/casino/game/roobet-roulette",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:roulette-5ST9NhaBU.jpeg",
+      "id": "roobet-roulette",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Mines",
+      "url": "https://roobet.com/casino/game/roobet-mines",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:mines-5tVyuS2-l.jpeg",
+      "id": "roobet-mines",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Crash",
+      "url": "https://roobet.com/casino/game/roobet-crash",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:crash-C4jtpyRc9.jpeg",
+      "id": "roobet-crash",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Mission Uncrossable",
+      "url": "https://roobet.com/casino/game/roobet-mission-uncrossable",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:linearmines-5jej2hLly.jpeg",
+      "id": "roobet-mission-uncrossable",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Blackjack",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:blackjack-TfTb3tojO.jpeg",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Tiki 21 Blackjack",
+      "url": "https://roobet.com/casino/game/lucky-pengwin-tiki-21",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/luckypengwin:tiki21-PzkRFqCJK.jpeg",
+      "id": "lucky-pengwin-tiki-21",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Keno",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:keno-tMy7cCTHC.jpeg",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Slide",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:slide-ubGsHLcVa.jpeg",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Limbo",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:limbo-htQ7OJaOm.png",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Striker",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:highstriker-6DKo88B6u.jpeg",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Hilo",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:hilo-BldSCo2lS.jpeg",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Wheel",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:wheel-HaJ9aT2v-.jpeg",
+      "category": "roobet-originals"
+    },
+    {
+      "name": "Coinflip",
+      "url": "https://roobet.com/casino/game/undefined",
+      "thumb": "https://roobet-dev-public-images-prod.s3.amazonaws.com/housegames:coinflip2-RZtHyfFSP.png",
+      "category": "roobet-originals"
+    }
+  ]
+}

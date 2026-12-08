@@ -1,0 +1,127 @@
+{
+  "casino": "Bets.io",
+  "category": "bets.io",
+  "capturedAt": "2026-12-08T20:05:54.304Z",
+  "games": [
+    {
+      "name": "Big Bass Cluster Catch",
+      "url": "https://www.bets.io/casino/games/big-bass-cluster-catch",
+      "id": "big-bass-cluster-catch",
+      "category": "new-releases"
+    },
+    {
+      "name": "Thunder Luck",
+      "url": "https://www.bets.io/casino/games/thunder-luck",
+      "id": "thunder-luck",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bonsai Gold 3 Hold & Win",
+      "url": "https://www.bets.io/casino/games/bonsai-gold-3-hold-win",
+      "id": "bonsai-gold-3-hold-win",
+      "category": "new-releases"
+    },
+    {
+      "name": "Sweet Bonanza Xmas 2500",
+      "url": "https://www.bets.io/casino/games/sweet-bonanza-xmas-2500",
+      "id": "sweet-bonanza-xmas-2500",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hotfire Chilli 2000",
+      "url": "https://www.bets.io/casino/games/hotfire-chilli-2000",
+      "id": "hotfire-chilli-2000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Hellmageddon",
+      "url": "https://www.bets.io/casino/games/hellmageddon",
+      "id": "hellmageddon",
+      "category": "new-releases"
+    },
+    {
+      "name": "4 Supercharged Clovers: Super Wheel",
+      "url": "https://www.bets.io/casino/games/4-supercharged-clovers-super-wheel",
+      "id": "4-supercharged-clovers-super-wheel",
+      "category": "new-releases"
+    },
+    {
+      "name": "Bonanza Billion Merge Up+ X-mas",
+      "url": "https://www.bets.io/casino/games/bonanza-billion-merge-up-x-mas",
+      "id": "bonanza-billion-merge-up-x-mas",
+      "category": "new-releases"
+    },
+    {
+      "name": "Gold & Cold",
+      "url": "https://www.bets.io/casino/games/gold-cold",
+      "id": "gold-cold",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wild Valley Shootout",
+      "url": "https://www.bets.io/casino/games/wild-valley-shootout",
+      "id": "wild-valley-shootout",
+      "category": "new-releases"
+    },
+    {
+      "name": "Crown Coins 2",
+      "url": "https://www.bets.io/casino/games/crown-coins-2",
+      "id": "crown-coins-2",
+      "category": "new-releases"
+    },
+    {
+      "name": "Mad Hit Santa's Gold",
+      "url": "https://www.bets.io/casino/games/mad-hit-santas-gold",
+      "id": "mad-hit-santas-gold",
+      "category": "new-releases"
+    },
+    {
+      "name": "Xmas Teddy x1000",
+      "url": "https://www.bets.io/casino/games/xmas-teddy-x1000",
+      "id": "xmas-teddy-x1000",
+      "category": "new-releases"
+    },
+    {
+      "name": "Snow Wolf Saga 2",
+      "url": "https://www.bets.io/casino/games/snow-wolf-saga-2",
+      "id": "snow-wolf-saga-2",
+      "category": "new-releases"
+    },
+    {
+      "name": "3 Pots of the Sultan",
+      "url": "https://www.bets.io/casino/games/3-pots-of-the-sultan",
+      "id": "3-pots-of-the-sultan",
+      "category": "new-releases"
+    },
+    {
+      "name": "Wheel of Gods",
+      "url": "https://www.bets.io/casino/games/wheel-of-gods",
+      "id": "wheel-of-gods",
+      "category": "new-releases"
+    },
+    {
+      "name": "Joker Frosty Coins",
+      "url": "https://www.bets.io/casino/games/joker-frosty-coins",
+      "id": "joker-frosty-coins",
+      "category": "new-releases"
+    },
+    {
+      "name": "Starlight Princess Pop",
+      "url": "https://www.bets.io/casino/games/starlight-princess-pop",
+      "id": "starlight-princess-pop",
+      "category": "new-releases"
+    },
+    {
+      "name": "Chihuahuas VS Goblins",
+      "url": "https://www.bets.io/casino/games/chihuahuas-vs-goblins",
+      "id": "chihuahuas-vs-goblins",
+      "category": "new-releases"
+    },
+    {
+      "name": "Burning Fleet Treasures: Hold & Win",
+      "url": "https://www.bets.io/casino/games/burning-fleet-treasures-hold-win",
+      "id": "burning-fleet-treasures-hold-win",
+      "category": "new-releases"
+    }
+  ]
+}
